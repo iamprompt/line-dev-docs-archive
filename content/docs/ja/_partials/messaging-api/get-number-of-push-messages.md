@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-number-of-push-messages
-__hash__: '-FUbwz5sC9kwNWKl2e0xo_94nAlX8LtigGbVZ3ywMY4'
+__hash__: oc3hqL57I2fzvETPIFB6D1hbv9KI3qjP1PywYHzkMcI
 seo:
   description: ''
 ---
@@ -32,9 +32,7 @@ seo:
   :::
 ::
 
-#### APIプレイグラウンド
-
-:api-playground{endpoint="/bot/message/delivery/push"}#### レート制限
+#### レート制限
 
 2,000リクエスト/秒
 

@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-number-of-multicast-messages
-__hash__: x1CQF7A-1ee4Wa-9LelQf06-30nwoIMurE6eMGxBWvE
+__hash__: ySIbB9hGs8I3UrNkBhrrq6GzQTVPzsb70HfwV68Yu8w
 seo:
   description: ''
 ---
@@ -32,9 +32,7 @@ seo:
   :::
 ::
 
-#### APIプレイグラウンド
-
-:api-playground{endpoint="/bot/message/delivery/multicast"}#### レート制限
+#### レート制限
 
 2,000リクエスト/秒
 

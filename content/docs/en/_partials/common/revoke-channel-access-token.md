@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/common/revoke-channel-access-token
-__hash__: zyxhk-NRTsy6HPbJ6um9zNNr1Yr79Wvrw_iRhE_6XXI
+__hash__: fXbvRSfZfb9-VNcdkvxpUw6MQnghqW74uhnTsNCI8qs
 seo:
   description: ''
 ---
@@ -38,9 +38,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/oauth/revoke"}#### Request headers
+#### Request headers
 
 ::parameter-table
   :::parameter-table-entry{required="true"}

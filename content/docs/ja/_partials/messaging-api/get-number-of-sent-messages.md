@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-number-of-sent-messages
-__hash__: 0E82mLVAvN3FpzHvtEtLXLHc7K9OT2QKoE22qqjH19U
+__hash__: Pm3dfE96HxI8iCnpmNaBPC5UWbOLAFxsj570Qrcv4tg
 seo:
   description: ''
 ---
@@ -36,9 +36,7 @@ seo:
   :::
 ::
 
-#### APIプレイグラウンド
-
-:api-playground{endpoint="/bot/message/quota/consumption"}#### レート制限
+#### レート制限
 
 2,000リクエスト/秒
 

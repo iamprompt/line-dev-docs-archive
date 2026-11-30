@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-quota
-__hash__: Op-GaicEpYHfgJjkoHjQlQ0j-g7hLaFFfSUsiMH6R3Q
+__hash__: Uc3-ChOOre6mZ1grenCUYAeU76m_rbS3aVXaXHERkgU
 seo:
   description: ''
 ---
@@ -34,9 +34,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/bot/message/quota"}#### Rate limit
+#### Rate limit
 
 2,000 requests per second
 

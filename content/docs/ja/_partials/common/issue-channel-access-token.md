@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/common/issue-channel-access-token
-__hash__: dRmIi89SAdxI9m-U-Jdn-4oKfSsOLO7e5Zu80k9EJls
+__hash__: T1uwsCogKGye_HFQyXrWR8fAbOwpmQBDMuWTjUU88V8
 seo:
   description: ''
 ---
@@ -40,9 +40,7 @@ seo:
   :::
 ::
 
-#### APIプレイグラウンド
-
-:api-playground{endpoint="/oauth/accessToken"}#### レート制限
+#### レート制限
 
 370リクエスト/秒
 

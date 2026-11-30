@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-number-of-sent-messages
-__hash__: wiV_sWJ0mbG1LhxmeFWNycmCjjdBoabk3tJvLmiuDPk
+__hash__: nchDXHXFdo5PTmq3qrEaDoqJcNonDspBhcOcS1WtkG0
 seo:
   description: ''
 ---
@@ -36,9 +36,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/bot/message/quota/consumption"}#### Rate limit
+#### Rate limit
 
 2,000 requests per second
 

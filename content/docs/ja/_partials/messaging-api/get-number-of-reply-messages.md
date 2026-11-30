@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-number-of-reply-messages
-__hash__: xJgVehokagT5Dh1nXgIxEz6YJXEEmW2viS7fsGJ1QKU
+__hash__: G9jd_62m4KR_qiI6X_gsUKAjy7pFIbti6mFFs-42YTQ
 seo:
   description: ''
 ---
@@ -32,9 +32,7 @@ seo:
   :::
 ::
 
-#### APIプレイグラウンド
-
-:api-playground{endpoint="/bot/message/delivery/reply"}#### レート制限
+#### レート制限
 
 2,000リクエスト/秒
 

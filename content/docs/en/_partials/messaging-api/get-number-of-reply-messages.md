@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-number-of-reply-messages
-__hash__: 78tO5DolYscdLP1lp2WLrUTALYutwcoKAsqjC29u8Ak
+__hash__: XTrDA2uLknq9qIWnZue5fFhAwd9FY4_zQKC0Sr0-Hbs
 seo:
   description: ''
 ---
@@ -32,9 +32,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/bot/message/delivery/reply"}#### Rate limit
+#### Rate limit
 
 2,000 requests per second
 

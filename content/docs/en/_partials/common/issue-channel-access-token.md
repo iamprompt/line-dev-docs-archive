@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/common/issue-channel-access-token
-__hash__: TqKjQQF4oB3PMF_Lx0Co1bu6AKKZoIWaUZ2Q4L9WhnU
+__hash__: gPY1Xe9apORC-15fOLd0yVVVV2w9fzlW1MnazKGhDDw
 seo:
   description: ''
 ---
@@ -40,9 +40,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/oauth/accessToken"}#### Rate limit
+#### Rate limit
 
 370 requests per second
 

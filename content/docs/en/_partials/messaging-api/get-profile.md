@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-profile
-__hash__: xH7jfny8ErUdt8m_HNtq8RchC_nsVr5YBCm3jrEoBig
+__hash__: rg7c1YRDyWZSRGbPCbX_2xphuN0atwUJ4hyJ9ZNd7sE
 seo:
   description: ''
 ---
@@ -50,9 +50,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/bot/profile/{userId}"}#### Rate limit
+#### Rate limit
 
 2,000 requests per second
 

@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-quota
-__hash__: HwIUsXAkgZi_fYeKXxqzJNrPiiLYiXfBRS97DZjq1zg
+__hash__: 4h_4qt4UCYLRSh44f_iNCPnCpnt4ZRoUGAuz-vmFvVg
 seo:
   description: ''
 ---
@@ -34,9 +34,7 @@ seo:
   :::
 ::
 
-#### APIプレイグラウンド
-
-:api-playground{endpoint="/bot/message/quota"}#### レート制限
+#### レート制限
 
 2,000リクエスト/秒
 

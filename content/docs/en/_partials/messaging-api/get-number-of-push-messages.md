@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-number-of-push-messages
-__hash__: musMcTDe-6sJRjrv8QB7waL3x68Ft4Id3pW-Wutu23U
+__hash__: OaKY1_8f2QCMtLBeNnDkGlioLj3K6yCOgUpoviACWD8
 seo:
   description: ''
 ---
@@ -32,9 +32,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/bot/message/delivery/push"}#### Rate limit
+#### Rate limit
 
 2,000 requests per second
 

@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-profile
-__hash__: lmsvlnjbsMKBZUjBll_ReIYF-0pyRQub5DNQltF_SJI
+__hash__: T2-LCyHL8HQuQEqxS5C-0hiQ31nVryz4LyWWaawkKDc
 seo:
   description: ''
 ---
@@ -46,9 +46,7 @@ seo:
   :::
 ::
 
-#### APIプレイグラウンド
-
-:api-playground{endpoint="/bot/profile/{userId}"}#### レート制限
+#### レート制限
 
 2,000リクエスト/秒
 

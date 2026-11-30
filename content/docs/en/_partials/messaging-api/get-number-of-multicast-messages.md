@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-number-of-multicast-messages
-__hash__: kMPDEZe_8woPPAsrnwRPKDClO6BX3bSCJS8EBCRt8UA
+__hash__: iY9bDqSBg4pXHs27h6Dn_UookXrrXm1P3sb6-aS1xZY
 seo:
   description: ''
 ---
@@ -32,9 +32,7 @@ seo:
   :::
 ::
 
-#### API Playground
-
-:api-playground{endpoint="/bot/message/delivery/multicast"}#### Rate limit
+#### Rate limit
 
 2,000 requests per second
 
