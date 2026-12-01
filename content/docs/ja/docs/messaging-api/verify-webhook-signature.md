@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /ja/docs/messaging-api/verify-webhook-signature
-__hash__: Kj-Jwohg0U--0s8nXCa9Sll-5Lu3ClJ87Epga_Sy5YA
+__hash__: EGP_7ok4dfNAbKr4IHfjZqS45En69tvu5N2N9ikZP_s
 seo:
   title: Webhookの署名を検証する
   description: null
@@ -43,6 +43,8 @@ Webhookの署名の検証を行うには、Messaging APIチャネルのチャネ
 新しいチャネルシークレットを発行すると、現在のチャネルシークレットは無効になります。チャネルシークレットの再発行は、既存のチャネルシークレットを利用していたサービスへの影響を十分に調査してから行ってください。
 
 LINEプラットフォームが、開発者に断りなくチャネルシークレットを再発行することはありません。
+
+チャネルシークレットの漏えいが疑われる場合の対応について詳しくは、『LINEプラットフォームの基礎知識』の「[チャネルの認証情報の漏えいが疑われる場合の対応](/docs/basics/responding-to-credential-leaks/)」を参照してください。
 
 ## 署名検証の仕組み
 

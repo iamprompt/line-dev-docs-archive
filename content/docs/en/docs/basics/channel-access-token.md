@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/basics/channel-access-token
-__hash__: zqThUjdeAP2kiY4dLvjn6VH-QMQP_qOaH0vlxgPtCRg
+__hash__: eK4Mq5cTP5m8nImczdMiMyDnTep2pEnLYkmaSKMJaYw
 seo:
   title: Channel access token
   description: null
@@ -129,3 +129,5 @@ For this reason, if you suspect that your revocable channel access token has bee
 
 - [Revoke channel access token v2.1](/reference/messaging-api/#revoke-channel-access-token-v2-1)
 - [Revoke short-lived or long-lived channel access token](/reference/messaging-api/#revoke-longlived-or-shortlived-channel-access-token)
+
+For more information, see [Respond to suspected channel credential leaks](/docs/basics/responding-to-credential-leaks/).

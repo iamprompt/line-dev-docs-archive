@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /ja/docs/basics/channel-access-token
-__hash__: '-mCfX8WmjXt6Vs71kBIk_NqcdZV1uqPNI3NRkZGPk9Y'
+__hash__: a0y76N1cKiYDGCoCDDUhR33Lqr0jGvUd_jxhBPVuRYI
 seo:
   title: チャネルアクセストークン
   description: null
@@ -121,3 +121,5 @@ seo:
 
 - [チャネルアクセストークンv2.1を取り消す](/reference/messaging-api/#revoke-channel-access-token-v2-1)
 - [短期または長期のチャネルアクセストークンを取り消す](/reference/messaging-api/#revoke-longlived-or-shortlived-channel-access-token)
+
+対応方法について詳しくは、「[チャネルの認証情報の漏えいが疑われる場合の対応](/docs/basics/responding-to-credential-leaks/)」を参照してください。

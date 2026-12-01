@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/messaging-api/verify-webhook-signature
-__hash__: nO_6BVRz17yUG11afbIG4lZEBVQ2bg6YvJKMPx3l7mo
+__hash__: iZFk0me35NkePuwBIoPEdSv5_Hlnco71UbELcBfcXZc
 seo:
   title: Verify webhook signature
   description: null
@@ -51,6 +51,8 @@ To reissue the channel secret, click **Issue** in the **Basic Settings** tab in 
 Issuing a new channel secret invalidates the current channel secret. Before reissuing a channel secret, thoroughly investigate the impact on services that were using the existing channel secret.
 
 The LINE Platform will not reissue a channel secret without the developer's consent.
+
+For more information about responding to a suspected channel secret leak, see [Respond to suspected channel credential leaks](/docs/basics/responding-to-credential-leaks/) in the LINE Platform basics.
 
 ## How signature verification works
 
