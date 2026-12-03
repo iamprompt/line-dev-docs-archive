@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-coupon
-__hash__: KdUmtUICEE-WHC9ATf_mlSCuSOurzHTlI41E0BSarwo
+__hash__: 90WBr8ygyTrfRn_CFBCCf8bqfsk_33nQ_sADduBVpVM
 seo:
   description: ''
 ---
@@ -22,7 +22,7 @@ seo:
     ::::code-tabs
       :::::tab{lang="shell"}
       ```sh
-      curl -v -X GET https://api.line.me/v2/bot/coupon/01JYNW8JMQVFBNWF1APF8Z3FS7 \
+      curl -v -X GET https://api.line.me/v2/bot/coupon/01M8TG8FA0Y6SBD3YH74YM6QE6 \
       -H 'Authorization: Bearer {channel access token}'
       ```
       :::::
@@ -183,7 +183,7 @@ seo:
       #undefined
       Number
 
-      クーポンの有効期間の開始日時。UNIX時間（秒）です。
+      クーポンを獲得および利用できるようになる日時。UNIX時間（秒）です。
       :::::
 
       :::::parameter-table-entry
@@ -193,7 +193,35 @@ seo:
       #undefined
       Number
 
-      クーポンの有効期間の終了日時。UNIX時間（秒）です。
+      クーポン自体の利用終了日時。UNIX時間（秒）です。
+
+      - クーポン作成時に固定の利用期限を指定した場合は、その日時が返ります。
+      - クーポンの獲得期限（`acquireEndTimestamp`）と獲得後に利用できる日数（`expirationDay`）を指定した場合は、`timezone`を基準として、獲得期限の日付から指定日数が経過した日の23:59:59が返ります。
+      - 利用期限がないクーポンの場合は、UTC+9において4桁の西暦で表せる最大の日時（`253402268399`）が返ります。
+      :::::
+
+      :::::parameter-table-entry{annotation="含まれないことがあります"}
+      #undefined
+      acquireEndTimestamp
+
+      #undefined
+      Number
+
+      クーポンを獲得できる期限。UNIX時間（秒）です。  
+
+      固定の期限を指定した場合は、`endTimestamp`と同じ日時になります。獲得期限が設定されていない場合、このプロパティは省略されます。
+      :::::
+
+      :::::parameter-table-entry{annotation="含まれないことがあります"}
+      #undefined
+      expirationDay
+
+      #undefined
+      Number
+
+      クーポンを獲得した日から数えて、利用期間の終了日までの日数。ユーザーごとの利用期限は、`timezone`を基準として、獲得日からこの日数が経過した日の23:59:59です。  
+
+      獲得後に利用できる日数が設定されていない場合、このプロパティは省略されます。
       :::::
 
       :::::parameter-table-entry
@@ -203,7 +231,7 @@ seo:
       #undefined
       String
 
-      有効期間の基準となるタイムゾーン。  
+      獲得期間と利用期間の基準となるタイムゾーン。  
 
       以下のいずれかの値が含まれます。
 
@@ -317,8 +345,8 @@ seo:
       クーポンのステータス。
 
       - `DRAFT`：下書き保存されたクーポン。
-      - `RUNNING`：有効期間前、または有効期間中のクーポン。
-      - `CLOSED`：期限切れ、または終了したクーポン。
+      - `RUNNING`：公開済みのクーポン。獲得開始前も含め、クーポン自体の利用終了日時（`endTimestamp`）を過ぎるか、クーポンを終了するまで、このステータスが返ります。
+      - `CLOSED`：クーポン自体の利用終了日時（`endTimestamp`）を過ぎたか、終了したクーポン。
       :::::
 
       :::::parameter-table-entry
@@ -340,16 +368,18 @@ seo:
       :::::tab{lang="json"}
       ```json
       {
-        "couponId": "01K0B456W5Y6SBD3YH74YM6QE6",
+        "couponId": "01M8TG8FA0Y6SBD3YH74YM6QE6",
         "title": "友だち限定クーポン",
-        "description": "- クーポンを使用するには、この画面をスタッフに提示してください。\n- 使用済みのクーポンはご利用になれません。また、お客さまの操作で誤って「使用済み」にしてしまった場合も利用できなくなります。\n- 本クーポンは有効期間に関わらず、予告なく変更されたり、終了したりする場合があります。",
+        "description": "- クーポンを使用するには、この画面をスタッフに提示してください。\n- 使用済みのクーポンはご利用になれません。また、お客さまの操作で誤って「使用済み」にしてしまった場合も利用できなくなります。\n- 本クーポンは利用期間に関わらず、予告なく変更されたり、終了したりする場合があります。",
         "acquisitionCondition": {
           "type": "lottery",
           "lotteryProbability": 50,
           "maxAcquireCount": -1
         },
-        "startTimestamp": 1752678000,
-        "endTimestamp": 1924959540,
+        "startTimestamp": 1796223600,
+        "endTimestamp": 1925564399,
+        "acquireEndTimestamp": 1924959599,
+        "expirationDay": 7,
         "timezone": "ASIA_TOKYO",
         "couponCode": "COUPONCODE123456",
         "maxUseCountPerTicket": 1,
@@ -366,7 +396,7 @@ seo:
         "imageUrl": "https://oa-coupon.line-scdn-dev.net/0h9gbUqRVkZkhfLHhXMLYZHwdyaCosWGBAPFR7cD5tZidsTnofYDVfezt-ZAR3YER9OzRfK35XZwR6TH5uYDF2TnJ-cBNyfURpPRl2RSFSXQc0TiJhYCFiXiZ8XXk0",
         "usageCondition": "1,000円以上のお支払いで利用可能",
         "status": "RUNNING",
-        "createdTimestamp": 1752720120
+        "createdTimestamp": 1796185800
       }
       ```
       :::::

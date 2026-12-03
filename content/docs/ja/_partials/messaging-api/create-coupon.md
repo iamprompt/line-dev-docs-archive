@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/create-coupon
-__hash__: fEoYnZtiDjdBZ-lVA67vaibFbrdqaTozIH4l8Wk0XzA
+__hash__: bTKy5ivdGZA2QAWBfMy_QoGHXQM1BRsuGcVJpWIrZNA
 seo:
   description: ''
 ---
@@ -17,7 +17,7 @@ seo:
 
   クーポンは作成しただけではユーザーには配布されません。作成したクーポンをメッセージとして送信する必要があります。詳しくは、『Messaging APIドキュメント』の「[Messaging APIでクーポンを送る手順](/docs/messaging-api/send-coupons-to-users/#send-coupons-using-messaging-api)」を参照してください。
 
-  有効なクーポンを最大5,000件作成できます。
+  クーポンは、下書き（`DRAFT`）と公開済み（`RUNNING`）を合わせて最大5,000件作成できます。
   :::
 
   :::reference-code
@@ -33,7 +33,7 @@ seo:
       '
       {
         "title": "友だち限定クーポン",
-        "description": "- クーポンを使用するには、この画面をスタッフに提示してください。\n- 使用済みのクーポンはご利用になれません。また、お客さまの操作で誤って「使用済み」にしてしまった場合も利用できなくなります。\n- 本クーポンは有効期間に関わらず、予告なく変更されたり、終了したりする場合があります。",
+        "description": "- クーポンを使用するには、この画面をスタッフに提示してください。\n- 使用済みのクーポンはご利用になれません。また、お客さまの操作で誤って「使用済み」にしてしまった場合も利用できなくなります。\n- 本クーポンは利用期間に関わらず、予告なく変更されたり、終了したりする場合があります。",
         "reward": {
           "type": "discount",
           "priceInfo": {
@@ -185,23 +185,46 @@ seo:
   #undefined
   Number
 
-  クーポンの有効期間の開始日時。  
+  クーポンを獲得および利用できるようになる日時。  
 
   UNIX時間（秒）で指定します。
   :::
 
-  :::parameter-table-entry{required="true"}
+  :::parameter-table-entry{optional=""}
   #undefined
   endTimestamp
 
   #undefined
   Number
 
-  クーポンの有効期間の終了日時。  
+  クーポンの利用期間が終了する日時。`endTimestamp`で指定した日時に、クーポンの獲得および利用の期間が終了します。  
 
-  UNIX時間（秒）で指定します。  
+  現在日時と`startTimestamp`の両方より後の日時を、UNIX時間（秒）で指定します。  
+  `endTimestamp`は`acquireEndTimestamp`や`expirationDay`と同時に指定できません。
+  :::
 
-  現在日時よりも前、あるいは開始日時よりも前の日時は指定できません。
+  :::parameter-table-entry{optional=""}
+  #undefined
+  acquireEndTimestamp
+
+  #undefined
+  Number
+
+  クーポンの獲得期限。  
+
+  現在日時より後、かつ`startTimestamp`以降の日時を、UNIX時間（秒）で指定します。  
+  `acquireEndTimestamp`を指定する場合は、獲得から何日後までクーポンを利用可能かを`expirationDay`で指定する必要があります。
+  :::
+
+  :::parameter-table-entry{optional=""}
+  #undefined
+  expirationDay
+
+  #undefined
+  Number
+
+  クーポンを獲得した日から数えて、利用期間の終了日までの日数。クーポンを獲得した日から何日後まで利用可能かを1〜365の整数で指定します。  
+  `timezone`を基準として、獲得日から指定の日数が経過した日の23:59:59までクーポンが利用可能となります。
   :::
 
   :::parameter-table-entry{required="true"}
@@ -211,7 +234,7 @@ seo:
   #undefined
   String
 
-  有効期間の基準となるタイムゾーン。  
+  獲得期間と利用期間の基準となるタイムゾーン。  
 
   以下のいずれかの値を指定します。
 
@@ -584,9 +607,9 @@ seo:
   :::reference-content
   以下のHTTPステータスコードと、エラーレスポンスを返します。
 
-  | コード   | 説明                                                                                                                                   |
-  | ----- | ------------------------------------------------------------------------------------------------------------------------------------ |
-  | `400` | クーポンを作成できませんでした。次のような理由が考えられます。- 無効なクーポンタイプが指定されている。 - 有効なクーポンの数が上限（最大5,000件）に達した。 - リワードオブジェクトで`priceInfo.type`と一致しないプロパティが指定されている。 |
+  | コード   | 説明                                                                                                                                                                      |
+  | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+  | `400` | クーポンを作成できませんでした。次のような理由が考えられます。- 無効なクーポンタイプが指定されている。 - 下書きと公開済みのクーポンの合計が上限（最大5,000件）に達した。 - リワードオブジェクトで`priceInfo.type`と一致しないプロパティが指定されている。 - 獲得期限と利用期限のプロパティの組み合わせが無効。 |
 
   詳しくは、[共通仕様](#common-specifications)の「[ステータスコード](#status-codes)」および「[エラーレスポンス](#error-responses)」を参照してください。
   :::
@@ -619,7 +642,7 @@ seo:
         ]
       }
 
-      // 有効なクーポンの数が上限を超えた場合
+      // 下書きと公開済みのクーポンの合計が上限を超えた場合
       {
         "message": "The request body has 1 error(s)",
         "details": [

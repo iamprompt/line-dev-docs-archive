@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/create-coupon
-__hash__: aZjS7pfF48m14uMzVvyURXOY0JymtZa4vogr7v7IySU
+__hash__: hPjr6bvifXymn4qibn1X-Y8XPHxyOj1MB-AU7k09uv8
 seo:
   description: ''
 ---
@@ -17,7 +17,7 @@ seo:
 
   Coupons aren't automatically sent to users just by creating them. You need to send the created coupon as a message. For more information, see [Steps to send coupons using the Messaging API](/docs/messaging-api/send-coupons-to-users/#send-coupons-using-messaging-api) in the Messaging API documentation.
 
-  You can create up to 5,000 valid coupons.
+  The combined limit for draft (`DRAFT`) and published (`RUNNING`) coupons is 5,000.
   :::
 
   :::reference-code
@@ -33,7 +33,7 @@ seo:
       '
       {
         "title": "Friends-only coupon",
-        "description": "- To redeem your coupon, present this screen at checkout.\n- Redeemable once only, even if previously redeemed only unintentionally by the customer.\n- The validity period of this coupon may change or it may be canceled without notice.",
+        "description": "- To redeem your coupon, present this screen at checkout.\n- Redeemable once only, even if previously redeemed only unintentionally by the customer.\n- This coupon may be changed or discontinued without notice, regardless of its validity period.",
         "reward": {
           "type": "discount",
           "priceInfo": {
@@ -147,6 +147,7 @@ For more information on rate limits, see [Rate limits](#rate-limits).
   Specify the coupon winning probability (%) as an integer from 1 to 99.  
 
   For example, if you specify 50, the winning probability will be 50%.
+
   Required when `acquisitionCondition.type` is `lottery`.
   :::
 
@@ -186,23 +187,49 @@ For more information on rate limits, see [Rate limits](#rate-limits).
   #undefined
   Number
 
-  Start date and time of the coupon validity period.  
+  Date and time when users can start acquiring and using the coupon.  
 
   Specify in UNIX time (in seconds).
   :::
 
-  :::parameter-table-entry{required="true"}
+  :::parameter-table-entry{optional=""}
   #undefined
   endTimestamp
 
   #undefined
   Number
 
-  End date and time of the coupon validity period.  
+  End date and time of the coupon validity period. The claim period and validity period both end at the date and time specified in `endTimestamp`.  
 
-  Specify in UNIX time (in seconds).  
+  Specify a UNIX timestamp (in seconds) that is later than both the current time and `startTimestamp`.  
 
-  You cannot specify a date and time before the current date and time or before the start date and time.
+  You can't specify `endTimestamp` together with `acquireEndTimestamp` or `expirationDay`.
+  :::
+
+  :::parameter-table-entry{optional=""}
+  #undefined
+  acquireEndTimestamp
+
+  #undefined
+  Number
+
+  End date and time of the claim period.  
+
+  Specify a UNIX timestamp (in seconds) that is later than the current time and at or after `startTimestamp`.  
+
+  If you specify `acquireEndTimestamp`, you must also use `expirationDay` to specify how many days after acquisition users can use the coupon.
+  :::
+
+  :::parameter-table-entry{optional=""}
+  #undefined
+  expirationDay
+
+  #undefined
+  Number
+
+  Number of days from the acquisition date to the last day of the coupon's validity period. Specify this number as an integer from 1 to 365.  
+
+  Users can use the coupon until 23:59:59 on the day that falls the specified number of days after the acquisition date, in the time zone set by `timezone`.
   :::
 
   :::parameter-table-entry{required="true"}
@@ -212,7 +239,7 @@ For more information on rate limits, see [Rate limits](#rate-limits).
   #undefined
   String
 
-  The timezone is used as the basis for the validity period.  
+  The time zone used for the claim period and validity period.  
 
   Specify one of the following values:
 
@@ -598,9 +625,9 @@ For more information on rate limits, see [Rate limits](#rate-limits).
   :::reference-content
   Returns the following HTTP status code and an error response:
 
-  | Code  | Description                                                                                                                                                                                                                                          |
-  | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | `400` | Couldn't create a coupon. Consider these reasons:- An invalid coupon type is specified. - The maximum number of valid coupons (maximum 5,000) has been reached. - A property that does not match `priceInfo.type` is specified in the reward object. |
+  | Code  | Description                                                                                                                                                                                                                                                                                                                                     |
+  | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+  | `400` | Couldn't create a coupon. Consider these reasons:- An invalid coupon type is specified. - The combined number of draft and published coupons has reached the limit of 5,000. - A property that does not match `priceInfo.type` is specified in the reward object. - The combination of properties for the claim and usage deadlines is invalid. |
 
   For more information, see [Status codes](#status-codes) and [Error responses](#error-responses) in the [Common specifications](#common-specifications) section.
   :::
@@ -633,7 +660,7 @@ For more information on rate limits, see [Rate limits](#rate-limits).
         ]
       }
 
-      // When the number of valid coupons exceeds the limit
+      // When creating another coupon would exceed the combined limit for draft and published coupons
       {
         "message": "The request body has 1 error(s)",
         "details": [

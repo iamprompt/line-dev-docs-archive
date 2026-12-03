@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/discontinue-coupon
-__hash__: ikKGAAKLJa5jUkT7J1teuE09iP7iATdg1twJ_uWDBqQ
+__hash__: CepIGwK29Os-emBeHU7KmomaS3Hxp_n_YcZ8ICnDGsM
 seo:
   description: ''
 ---
@@ -17,7 +17,7 @@ seo:
 
   クーポンを終了させると、すでにクーポンをメッセージとして受信していたユーザーがクーポンを獲得できなくなると共に、そのクーポンを獲得済みのユーザーも利用できなくなります。
 
-  終了したクーポンを再び有効にすることはできません。
+  終了したクーポンを再び利用可能な状態に戻すことはできません。
   :::
 
   :::reference-code

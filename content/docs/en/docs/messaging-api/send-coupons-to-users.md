@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/messaging-api/send-coupons-to-users
-__hash__: wRuX5bNGsC1kVcaatTzZX51eT_3iX8H2Uv5_7ClcJi0
+__hash__: BWyLoV8RQ9ydYQGsFlu66Z6SPizuHfOu9ZoX6GGqdkE
 seo:
   title: Create coupons and send them to users
   description: null
@@ -43,7 +43,7 @@ curl -v -X POST https://api.line.me/v2/bot/coupon \
 '
 {
   "title": "Friends-only coupon",
-  "description": "- To use this coupon, please show this screen to the staff.\n- Used coupons cannot be used again. If you accidentally mark it as \"used\", it will also become unavailable.\n- This coupon may be changed or terminated without notice regardless of the validity period.",
+  "description": "- To use this coupon, please show this screen to the staff.\n- Used coupons cannot be used again. If you accidentally mark it as \"used\", it will also become unavailable.\n- This coupon may be changed or discontinued without notice, regardless of its validity period.",
   "reward": {
     "type": "discount",
     "priceInfo": {
@@ -63,6 +63,58 @@ curl -v -X POST https://api.line.me/v2/bot/coupon \
 }'
 ```
 
+When creating a coupon, you can set acquisition conditions such as "only users who won the lottery can acquire it" by setting `acquisitionCondition.type` to `lottery` in the request body. You can also specify the coupon's benefits using the [reward object](/reference/messaging-api/#create-coupon-reward-object) (`reward`), such as "50% discount" or "100 yen cashback".
+
+For more information, see [Create a coupon](/reference/messaging-api/#create-coupon) in the Messaging API reference.
+
+### Set the coupon validity period
+
+You can set the coupon validity period in three ways when you create a coupon.
+
+1. Set a fixed end date and time (`endTimestamp`). For example, you can make the coupon valid through August 31, 2030.
+2. Set the number of days from the acquisition date to the last day users can use the coupon (`expirationDay`). For example, users can use the coupon through the end of the day two weeks after they acquire it.
+3. Set a claim deadline (`acquireEndTimestamp`) and the number of days from the acquisition date to the last day users can use the coupon (`expirationDay`). For example, users can acquire the coupon through December 31, 2030, and use it through the end of the seventh day after they acquire it.
+
+For example, the following request creates a coupon that users can acquire through December 31, 2030, and use through the end of the seventh day after they acquire it, as described in option 3.
+
+```sh
+curl -v -X POST https://api.line.me/v2/bot/coupon \
+-H 'Authorization: Bearer {channel access token}' \
+-H 'Content-Type: application/json' \
+-d '
+{
+  "title": "Friends-only coupon",
+  "description": "To use this coupon, present this screen to the staff.",
+  "reward": {
+    "type": "discount",
+    "priceInfo": {
+      "type": "fixed",
+      "fixedAmount": 100
+    }
+  },
+  "acquisitionCondition": {
+    "type": "normal"
+  },
+  "startTimestamp": 0,
+  "acquireEndTimestamp": 1924959599,
+  "expirationDay": 7,
+  "imageUrl": "https://developers.line.biz/media/messaging-api/coupon/sample-coupon-image-100-yen-off.jpg",
+  "timezone": "ASIA_TOKYO",
+  "visibility": "UNLISTED",
+  "maxUseCountPerTicket": 1
+}'
+```
+
+You can also create coupons with no claim or usage deadline. To do so, omit `endTimestamp`, `acquireEndTimestamp`, and `expirationDay`.
+
+### You can't edit coupons you have created
+
+Once a coupon has been created, it can't be modified. To change the content of the coupon, you must first [discontinue a coupon](#discontinue-coupon) and then create a new one.
+
+When creating coupons using the LINE Official Account Manager, you can save them as drafts. However, you can't put coupons in a "draft" state when creating them using the Messaging API.
+
+### Check the coupon ID
+
 When you create a coupon, the coupon ID will be returned in the response.
 
 ```json
@@ -71,17 +123,7 @@ When you create a coupon, the coupon ID will be returned in the response.
 }
 ```
 
-When creating a coupon, you can set acquisition conditions such as "only users who won the lottery can acquire it" by setting `acquisitionCondition.type` to `lottery` in the request body. You can also specify the coupon's benefits using the [reward object](/reference/messaging-api/#create-coupon-reward-object) (`reward`), such as "50% discount" or "100 yen cashback".
-
-For more information, see [Create a coupon](/reference/messaging-api/#create-coupon) in the Messaging API reference.
-
 Once you have created a coupon, proceed to the [Send a coupon](#send-coupon) step.
-
-### You can't edit coupons you have created
-
-Once a coupon has been created, it can't be modified. To change the content of the coupon, you must first [discontinue a coupon](#discontinue-coupon) and then create a new one.
-
-When creating coupons using the LINE Official Account Manager, you can save them as drafts. However, you can't put coupons in a "draft" state when creating them using the Messaging API.
 
 ## Send a coupon
 
@@ -116,7 +158,7 @@ Users can open and get the delivered coupon and use it within the validity perio
 
 ## Discontinue a coupon
 
-Coupons automatically expire after the validity period specified when they were created, but you can also manually discontinue them before then using the [Discontinue a coupon](/reference/messaging-api/#discontinue-coupon) endpoint.
+A coupon automatically expires once the usage deadline for the coupon itself (`endTimestamp`) has passed. You can also manually discontinue it while it's published using the [Discontinue a coupon](/reference/messaging-api/#discontinue-coupon) endpoint.
 
 ```sh
 curl -v -X PUT https://api.line.me/v2/bot/coupon/01JYNW8JMQVFBNWF1APF8Z3FS7/close \
@@ -126,7 +168,7 @@ curl -v -X PUT https://api.line.me/v2/bot/coupon/01JYNW8JMQVFBNWF1APF8Z3FS7/clos
 
 Once a coupon is discontinued, users who have already received it as a message will no longer be able to get it, and users who have already obtained it will no longer be able to use it.
 
-Discontinued coupons can't be reactivated.
+Once a coupon ends, you can't make it available for use again.
 
 For more information, see [Discontinue a coupon](/reference/messaging-api/#discontinue-coupon) in the Messaging API reference.
 
@@ -156,14 +198,14 @@ This coupon list includes coupons created with both the Messaging API and [LINE 
 }
 ```
 
-You can also use the query parameter `status` to retrieve only valid coupons or only expired coupons. For more information, see [Get a list of coupons](/reference/messaging-api/#get-coupons-list) in the Messaging API reference.
+You can also use the query parameter `status` to retrieve only published coupons or only coupons that have ended. For more information, see [Get a list of coupons](/reference/messaging-api/#get-coupons-list) in the Messaging API reference.
 
 ## Get details of a coupon
 
 You can get the details of a specific coupon using the [Get details of a coupon](/reference/messaging-api/#get-coupon) endpoint.
 
 ```sh
-curl -v -X GET https://api.line.me/v2/bot/coupon/01JYNW8JMQVFBNWF1APF8Z3FS7 \
+curl -v -X GET https://api.line.me/v2/bot/coupon/01K0B456W5Y6SBD3YH74YM6QE6 \
 -H 'Authorization: Bearer {channel access token}'
 ```
 
@@ -173,7 +215,7 @@ You can retrieve details not only for coupons created using the Messaging API, b
 {
   "couponId": "01K0B456W5Y6SBD3YH74YM6QE6",
   "title": "Friends-only coupon",
-  "description": "- To redeem your coupon, present this screen at checkout.\n- Redeemable once only, even if previously redeemed only unintentionally by the customer.\n- The validity period of this coupon may change or it may be canceled without notice.",
+  "description": "- To redeem your coupon, present this screen at checkout.\n- Redeemable once only, even if previously redeemed only unintentionally by the customer.\n- This coupon may be changed or discontinued without notice, regardless of its validity period.",
   "acquisitionCondition": {
     "type": "lottery",
     "lotteryProbability": 50,
@@ -181,6 +223,7 @@ You can retrieve details not only for coupons created using the Messaging API, b
   },
   "startTimestamp": 1752678000,
   "endTimestamp": 1924959540,
+  "acquireEndTimestamp": 1924959540,
   "timezone": "ASIA_TOKYO",
   "couponCode": "COUPONCODE123456",
   "maxUseCountPerTicket": 1,

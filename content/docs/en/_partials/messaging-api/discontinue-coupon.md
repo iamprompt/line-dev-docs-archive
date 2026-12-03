@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/discontinue-coupon
-__hash__: 4Q9_VE__2X10YllPjZfk0hn_YDpe6T6ERMDAvwqFJII
+__hash__: sWPlpGiEep4FBx2cCmWxrBIMmtkdFn3ItZOqi8ITCFE
 seo:
   description: ''
 ---
@@ -17,7 +17,7 @@ seo:
 
   Once a coupon is discontinued, users who have already received it as a message will no longer be able to get it, and users who have already obtained it will no longer be able to use it.
 
-  Discontinued coupons can't be reactivated.
+  Once a coupon ends, you can't make it available for use again.
   :::
 
   :::reference-code

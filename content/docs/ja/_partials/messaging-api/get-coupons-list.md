@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/get-coupons-list
-__hash__: wkf9k2dwd0X-s8ehDYX6hClBJlYzeJCt8YOgXmMGjn0
+__hash__: RjfhC0Hfb7ojO-spC5SUuaC4amzLPWqoc2NiR2Qq5Xk
 seo:
   description: ''
 ---
@@ -13,7 +13,7 @@ seo:
 
 :api-endpoint{protocol="get" endpoint="https://api.line.me/v2/bot/coupon"}::reference-with-code
   :::reference-content
-  クーポンの一覧（クーポンIDとクーポン名）を取得するAPIです。有効なクーポンのみ、あるいは終了したクーポンのみを取得することもできます。
+  クーポンの一覧（クーポンIDとクーポン名）を取得するAPIです。公開済みのクーポンのみ、あるいは終了したクーポンのみを取得することもできます。
 
   このクーポンの一覧には、Messaging APIで作成したクーポンだけでなく、[LINE Official Account Manager](https://manager.line.biz/){rel="[\"nofollow\"]"}で作成したクーポンも含まれており、同じ一覧がLINE Official Account Managerでも確認できます。
   :::
@@ -25,7 +25,7 @@ seo:
       :::::tab{lang="shell"}
       ```sh
       curl -v -X GET https://api.line.me/v2/bot/coupon \
-      -H 'Authorization: Bearer {channel access token}'
+      -H 'Authorization: Bearer {channel access token}' \
       -d 'limit=100' \
       -d 'status=DRAFT,RUNNING' \
       -G
@@ -86,8 +86,8 @@ seo:
   取得するクーポンのステータス。省略した場合は、すべてのステータスのクーポンを取得対象とします。
 
   - `DRAFT`：下書き保存されたクーポン。
-  - `RUNNING`：有効期間前、または有効期間中のクーポン。
-  - `CLOSED`：期限切れ、または終了したクーポン。
+  - `RUNNING`：公開済みのクーポン。獲得期限は過ぎているがクーポン自体の利用終了日時（`endTimestamp`）はまだ迎えていないクーポン、および獲得開始前のクーポンも含まれます。
+  - `CLOSED`：クーポン自体の利用終了日時（`endTimestamp`）を過ぎたか、終了したクーポン。
 
   複数のパラメータを指定した場合、OR条件となります。
   :::

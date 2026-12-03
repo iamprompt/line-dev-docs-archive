@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-coupon
-__hash__: vxfWxGaJpPqNnLHBQNRsYnhfPTnP_bXgJAkJ0tfJ8YQ
+__hash__: TX7e022gDcGP7BMO9dP9p4lIqHAezYRanRESJ6xCrRI
 seo:
   description: ''
 ---
@@ -22,7 +22,7 @@ seo:
     ::::code-tabs
       :::::tab{lang="shell"}
       ```sh
-      curl -v -X GET https://api.line.me/v2/bot/coupon/01JYNW8JMQVFBNWF1APF8Z3FS7 \
+      curl -v -X GET https://api.line.me/v2/bot/coupon/01M8TG8FA0Y6SBD3YH74YM6QE6 \
       -H 'Authorization: Bearer {channel access token}'
       ```
       :::::
@@ -186,7 +186,7 @@ For more information on rate limits, see [Rate limits](#rate-limits).
       #undefined
       Number
 
-      Start date and time of the coupon validity period in UNIX time (in seconds).
+      Date and time when users can start acquiring and using the coupon, in UNIX time (in seconds).
       :::::
 
       :::::parameter-table-entry
@@ -196,7 +196,35 @@ For more information on rate limits, see [Rate limits](#rate-limits).
       #undefined
       Number
 
-      End date and time of the coupon validity period in UNIX time (in seconds).
+      End date and time for the coupon itself, in UNIX time (in seconds).
+
+      - If you specified a fixed usage deadline when creating the coupon, the response returns that date and time.
+      - If you specified a claim deadline (`acquireEndTimestamp`) and the number of days the coupon can be used after acquisition (`expirationDay`), the response returns 23:59:59 on the day that falls the specified number of days after the claim deadline date, in the time zone set by `timezone`.
+      - For a coupon with no usage deadline, the response returns `253402268399`, the latest date and time that can be represented with a four-digit year in UTC+9.
+      :::::
+
+      :::::parameter-table-entry{annotation="Not always included"}
+      #undefined
+      acquireEndTimestamp
+
+      #undefined
+      Number
+
+      End date and time of the claim period, in UNIX time (in seconds).  
+
+      If you specified a fixed deadline, this is the same date and time as `endTimestamp`. If no claim deadline is set, this property is omitted.
+      :::::
+
+      :::::parameter-table-entry{annotation="Not always included"}
+      #undefined
+      expirationDay
+
+      #undefined
+      Number
+
+      Number of days from the acquisition date to the last day of the coupon's validity period. A user's coupon expires at 23:59:59 on the day that falls this many days after the acquisition date, in the time zone set by `timezone`.  
+
+      If no number of days after acquisition is set, this property is omitted.
       :::::
 
       :::::parameter-table-entry
@@ -206,7 +234,7 @@ For more information on rate limits, see [Rate limits](#rate-limits).
       #undefined
       String
 
-      The timezone is used as the basis for the validity period.  
+      The time zone used for the claim period and validity period.  
 
       One of these values:
 
@@ -320,8 +348,8 @@ For more information on rate limits, see [Rate limits](#rate-limits).
       The status of the coupon.
 
       - `DRAFT`: Draft saved coupon.
-      - `RUNNING`: Upcoming or valid coupon.
-      - `CLOSED`: Expired or discontinued coupon.
+      - `RUNNING`: A published coupon. This status is returned until the usage deadline for the coupon itself (`endTimestamp`) passes or the coupon is discontinued, even if users can't acquire the coupon yet.
+      - `CLOSED`: The usage deadline for the coupon itself (`endTimestamp`) has passed, or the coupon has been discontinued.
       :::::
 
       :::::parameter-table-entry
@@ -343,16 +371,18 @@ For more information on rate limits, see [Rate limits](#rate-limits).
       :::::tab{lang="json"}
       ```json
       {
-        "couponId": "01K0B456W5Y6SBD3YH74YM6QE6",
+        "couponId": "01M8TG8FA0Y6SBD3YH74YM6QE6",
         "title": "Friends-only coupon",
-        "description": "- To redeem your coupon, present this screen at checkout.\n- Redeemable once only, even if previously redeemed only unintentionally by the customer.\n- The validity period of this coupon may change or it may be canceled without notice.",
+        "description": "- To redeem your coupon, present this screen at checkout.\n- Redeemable once only, even if previously redeemed only unintentionally by the customer.\n- This coupon may be changed or discontinued without notice, regardless of its validity period.",
         "acquisitionCondition": {
           "type": "lottery",
           "lotteryProbability": 50,
           "maxAcquireCount": -1
         },
-        "startTimestamp": 1752678000,
-        "endTimestamp": 1924959540,
+        "startTimestamp": 1796223600,
+        "endTimestamp": 1925564399,
+        "acquireEndTimestamp": 1924959599,
+        "expirationDay": 7,
         "timezone": "ASIA_TOKYO",
         "couponCode": "COUPONCODE123456",
         "maxUseCountPerTicket": 1,
@@ -369,7 +399,7 @@ For more information on rate limits, see [Rate limits](#rate-limits).
         "imageUrl": "https://oa-coupon.line-scdn-dev.net/0h9gbUqRVkZkhfLHhXMLYZHwdyaCosWGBAPFR7cD5tZidsTnofYDVfezt-ZAR3YER9OzRfK35XZwR6TH5uYDF2TnJ-cBNyfURpPRl2RSFSXQc0TiJhYCFiXiZ8XXk0",
         "usageCondition": "Usable for payments of 1,000 yen or more",
         "status": "RUNNING",
-        "createdTimestamp": 1752720120
+        "createdTimestamp": 1796185800
       }
       ```
       :::::

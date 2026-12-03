@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/get-coupons-list
-__hash__: gAIdrY4drfZ3rerqk6BK2LXxcJPYp5QeXKTN_T3IEFU
+__hash__: ztr-NmdvJYK9sGG6czGwKRQAkqSrtcQVSAlU_Wx3fW0
 seo:
   description: ''
 ---
@@ -13,7 +13,7 @@ seo:
 
 :api-endpoint{protocol="get" endpoint="https://api.line.me/v2/bot/coupon"}::reference-with-code
   :::reference-content
-  Get a list of coupons, including the coupon ID and coupon title. You can also get only valid coupons or only discontinued coupons.
+  Get a list of coupons, including the coupon ID and coupon title. You can also get only published coupons or only coupons that have ended.
 
   This coupon list includes coupons created using both the Messaging API and [LINE Official Account Manager](https://manager.line.biz/){rel="[\"nofollow\"]"}. You can view the same list in LINE Official Account Manager.
   :::
@@ -25,7 +25,7 @@ seo:
       :::::tab{lang="shell"}
       ```sh
       curl -v -X GET https://api.line.me/v2/bot/coupon \
-      -H 'Authorization: Bearer {channel access token}'
+      -H 'Authorization: Bearer {channel access token}' \
       -d 'limit=100' \
       -d 'status=DRAFT,RUNNING' \
       -G
@@ -86,8 +86,8 @@ For more information on rate limits, see [Rate limits](#rate-limits).
   The status of the coupon(s) to return. If omitted, coupons with all statuses will be included.
 
   - `DRAFT`: Draft saved coupon.
-  - `RUNNING`: Upcoming or valid coupon.
-  - `CLOSED`: Expired or discontinued coupon.
+  - `RUNNING`: A published coupon. This also includes a coupon whose claim deadline has passed while the usage deadline for the coupon itself (`endTimestamp`) is still in the future, as well as a coupon whose claim period hasn't started yet.
+  - `CLOSED`: The usage deadline for the coupon itself (`endTimestamp`) has passed, or the coupon has been discontinued.
 
   If you specify multiple parameters, the OR condition is used.
   :::
