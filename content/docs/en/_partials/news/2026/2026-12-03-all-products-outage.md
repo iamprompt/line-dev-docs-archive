@@ -9,7 +9,7 @@ meta: >-
   {"date":"2026-12-03 01:00 UTC","tags":"outage-report, line-platform,
   line-login, liff, line-mini-app, messaging-api, console","locale":"en"}
 path: /en/_partials/news/2026/2026-12-03-all-products-outage
-__hash__: K5o66FWm5lqwyA0blsZKebPVlAKatovdHs5iE92DL9w
+__hash__: q6jVjRKm6Qv3OQA3VSA9Vzp415sbwG8Vu7-moW_rVcs
 seo:
   title: '[Resolved] Notice about service outage for the LINE Platform'
   description: >-
@@ -63,12 +63,12 @@ There were instances where LINE Login did not work properly.
 
 #### LIFF/LINE MINI App
 
-- There were instances where LIFF/LINE MINI App could not be used normally.
-- There were instances where service messages were not sent per usual.
+- There were instances where LIFF/LINE MINI App could not be used properly.
+- There were instances where service messages were not sent properly.
 
 #### LINE Developers Console
 
-There were instances where some features of the LINE Developers Console could not be used normally.
+There were instances where some features of the LINE Developers Console could not be used properly.
 
   
 When an outage occurs, we post a preliminary report on the LINE API Status. For more information, see [Check the availability of the LINE Platform (LINE API Status)](/docs/basics/line-api-status/) in the LINE Platform basics.
