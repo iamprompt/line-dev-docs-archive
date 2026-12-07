@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /en/_partials/messaging-api/webhook-message
-__hash__: 76MZHith3sLrdJItE4HDZItV2BACrCcD-aGLA9ZhtVM
+__hash__: '-s0Kz6ZJpDe1_tOyQD69j5y0M0l1Dj2AlDDCiyUiddg'
 seo:
   description: ''
 ---
@@ -123,7 +123,7 @@ Webhook event object which contains the sent message from a user. The `message` 
       Message text.
 
       - If the end user sends a LINE emoji, the LINE emoji will be included as a string, like `(hello)` or `(love)`. You can find the LINE emoji details in the `emojis` property.
-      - If the end user mentions someone, the display name of the recipient's LINE account will be included as a string, like `@example`. You can find the mention details in the `mention` property.
+      - If the end user mentions someone, the display name of the recipient will be included as a string, like `@example` or `@Agent i`. You can find the mention details in the `mention` property, which excludes mentions of Agent i.
       :::::
 
       :::::parameter-table-entry{annotation="Not always included"}
@@ -192,7 +192,7 @@ Webhook event object which contains the sent message from a user. The `message` 
       #undefined
       Object
 
-      Object containing the contents of the mentioned user. Only included in the message event when the `text` property contains a mention.
+      Object containing information about mentions. The message event includes this property only when the `text` property contains a mention. This property excludes mentions of Agent i.
       :::::
 
       :::::parameter-table-entry

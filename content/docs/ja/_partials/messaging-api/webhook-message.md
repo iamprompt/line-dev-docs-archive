@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{}'
 path: /ja/_partials/messaging-api/webhook-message
-__hash__: X45vRuQNaRuPIQLQeZ9bXvoSUEoSFpvTWZ2A0HZcHLg
+__hash__: npFBPBmK-vv9FzY6uuTK8kAmDxYJTY2AaqdhMVfDX2Q
 seo:
   description: ''
 ---
@@ -123,7 +123,7 @@ seo:
       メッセージのテキスト
 
       - エンドユーザーがLINE絵文字を送信した場合は、`(hello)`や`(love)`のように、LINE絵文字が文字列で含まれます。LINE絵文字の詳細は、`emojis`プロパティで確認できます。
-      - エンドユーザーがメンションした場合は、`@example`のように、送信相手のLINEアカウントの表示名が文字列で含まれます。メンションの詳細は、`mention`プロパティで確認できます。
+      - エンドユーザーがメンションした場合は、`@example`や`@Agent i`のように、メンション先の表示名が文字列で含まれます。メンションの詳細は、`mention`プロパティで確認できます。ただし、Agent iへのメンションは`mention`プロパティには含まれません。
       :::::
 
       :::::parameter-table-entry{annotation="含まれないことがあります"}
@@ -188,7 +188,7 @@ seo:
       #undefined
       Object
 
-      メンションの情報を含むオブジェクト。`text`プロパティにメンションが含まれる場合のみ、メッセージイベントに含まれます。
+      メンションの情報を含むオブジェクト。`text`プロパティにメンションが含まれる場合のみ、メッセージイベントに含まれます。ただし、Agent iに対するメンションは`mention`プロパティには含まれません。
       :::::
 
       :::::parameter-table-entry

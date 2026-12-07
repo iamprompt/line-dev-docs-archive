@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":null}'
 path: /ja/docs/messaging-api/receiving-messages
-__hash__: YNbLhhY2sxgRKgxO6GtdElgoJYtZcaWPgjjRMnKrCks
+__hash__: YTmnKW-82LEeeyYiSC4HFf4m4WNuqsio3iybPY5ctIc
 seo:
   title: メッセージ（Webhook）を受信する
   description: null
@@ -133,6 +133,15 @@ Webhookイベントオブジェクトに含まれるデータに基づいて、�
 ```
 
 なお、ボットのユーザーIDは、[Webhookのリクエストボディ](/reference/messaging-api/#request-body)にある`destination`プロパティや、「[LINE公式アカウント（ボット）の情報を取得する](/reference/messaging-api/#get-bot-info)」エンドポイントで取得できる`userId`プロパティで確認できます。
+
+#### Agent iへのメンションを含むメッセージが送信されたときのWebhook
+
+LINE公式アカウントが参加しているグループトークや複数人トークにおいて、ユーザーが送信したメッセージにAgent iへのメンションがあった場合、ボットサーバーに送信されるWebhookイベント内の[テキストメッセージオブジェクト](/reference/messaging-api/#wh-text)は、次のように設定されます。
+
+- `text`に`@Agent i`が文字列として含まれる。
+- `mention.mentionees`にはAgent iへのメンションは含まれない。
+
+また、ユーザーに対するAgent iからの返信は、Webhookイベントとしてボットサーバーに送信されません。
 
 ### その他のWebhookイベント
 
