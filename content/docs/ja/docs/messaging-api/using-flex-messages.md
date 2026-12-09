@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /ja/docs/messaging-api/using-flex-messages
-__hash__: UZeF0Pfsx0tGmPA3khsagMyHFDHyC99YoRPGqozoVzo
+__hash__: inSPnLnuk-f32dyEpMK9sLHH0xyQmog0O2m37WKMHcU
 seo:
   title: Flex Messageを送信する
   description: null
@@ -47,7 +47,7 @@ Flex Messageは、すべてのバージョンのLINEでサポートされます�
 
 [Flex Message Simulator](/flex-simulator/)を使うと、メッセージを実際に送信しなくても、描画された状態を確認できます。
 
-![Flex Message Simulator](/media/messaging-api/using-flex-messages/flex-message-simulator-ja.webp){className="[\"border\"]"}
+![Flex Message Simulatorの画面。左にツリービューエリア、中央にプレビューエリア、右にプロパティエリアが表示される](/media/messaging-api/using-flex-messages/flex-message-simulator-preview.webp){className="[\"border\"]"}
 
 Flex Message Simulatorについて詳しくは、「[チュートリアル - Flex Message Simulatorでデジタル名刺を作成する](/docs/messaging-api/using-flex-message-simulator/)」を参照してください。
 

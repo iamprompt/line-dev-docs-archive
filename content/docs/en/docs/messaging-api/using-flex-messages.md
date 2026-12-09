@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/messaging-api/using-flex-messages
-__hash__: 4oqwR_yGou9f-XVNkYqa8uKhrck00rBesE2uC044ny0
+__hash__: nTr6Qc5xwm8ei4sCyOHc1jyFf4J9g1E7o78UbC0FjFQ
 seo:
   title: Send Flex Messages
   description: null
@@ -49,7 +49,7 @@ Flex Messages are supported in all LINE versions. The features listed below aren
 
 With the [Flex Message Simulator](/flex-simulator/), you can check the layout of Flex Messages without sending messages to see the rendered version.
 
-![Flex Message Simulator](/media/messaging-api/using-flex-messages/flex-message-simulator-en.webp){className="[\"border\"]"}
+![Flex Message Simulator with the tree view area on the left, the preview area in the center, and the property area on the right](/media/messaging-api/using-flex-messages/flex-message-simulator-preview.webp){className="[\"border\"]"}
 
 For more information on Flex Message Simulator, see [Tutorial - Create a digital business card with Flex Message Simulator](/docs/messaging-api/using-flex-message-simulator/).
 

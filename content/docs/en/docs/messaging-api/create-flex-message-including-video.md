@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/messaging-api/create-flex-message-including-video
-__hash__: 1duXnLcbkg8CNsERyzwUMQ2edidxz4SbNJbY8CZR19Q
+__hash__: ToJN9foNMCzWUXa4H_gjLUEcEMK-3DQ6B7ZQ5sQgyLs
 seo:
   title: Create a Flex Message including a video
   description: null
@@ -289,13 +289,13 @@ The second button is **More information** that shows the label for a URI action 
 
 If the version of LINE is lower than the version that supports the video component, the component specified as the value of the `altContent` property will be displayed. Use a [box](/reference/messaging-api/#box) component or an [image](/reference/messaging-api/#f-image) component for the `altContent` property.
 
-## Videos in Flex Message Simulator
+## Video playback in Flex Message Simulator
 
-You can't preview a video on [Flex Message Simulator](/flex-simulator/). Instead, the alternative content you set is displayed in the preview area of Flex Message Simulator, like in [Display on version of LINE that doesn't support the video component](#alt-content).
+You can play videos included in a Flex Message in the preview area of [Flex Message Simulator](/flex-simulator/). At the top of the preview area, turn on **Show hero video's alt content** to switch to the [alternative content](#alt-content).
 
-To check the video in Flex Messages you composed with the Flex Message Simulator, send the message from the simulator to your LINE. You can send a test message from the simulator with the **Send...** menu at the top right section of the Flex Message Simulator.
+To check how the message looks in the LINE app, click **Send** at the top right of the simulator and send a test message. For details on registering a recipient, see [Improved recipient setup screen](/news/2026/11/25/flex-message-simulator-redesign/#easy-to-select-the-recipient-20261125).
 
-![The Send... button on Flex Message Simulator](/media/messaging-api/create-flex-message-including-video/send.png){className="[\"w-fix-360\",\"bg-border\"]"}
+![](/media/messaging-api/create-flex-message-including-video/send.webp){className="[\"w-fix-440\",\"bg-border\"]"}
 
 ## Related pages
 

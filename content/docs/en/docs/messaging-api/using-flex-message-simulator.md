@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/messaging-api/using-flex-message-simulator
-__hash__: 6MSq6yC-fSmEEoFaOtm8No_dhdYHu03y5-OYZTQnzSs
+__hash__: iS7Nsb506pwhH3u-eBmN50P7L4e7ipRppdEF5KLfrhA
 seo:
   title: Tutorial - Create a digital business card with Flex Message Simulator
   description: null
@@ -18,9 +18,9 @@ In this tutorial, you'll learn how to use [Flex Message Simulator](/flex-simulat
 
 ## Goal
 
-The outcome of this tutorial is a digital business card as shown below. You can see the outcome defined in JSON from this :file-link[download link]{file="/media/code-samples/flex-message-simulator-example.json"}. But we recommend that you to go through this tutorial to become familiar with Flex Message Simulator. We guarantee, this tool will become quite handy to deal with a limitless number of use cases for Flex Messages.
+The outcome of this tutorial is a digital business card as shown below. You can get the outcome defined in JSON from this :file-link[download link]{file="/media/code-samples/flex-message-simulator-example.json"}. However, we recommend that you go through this tutorial to become familiar with Flex Message Simulator. We guarantee, this tool will become very handy for dealing with various use cases for Flex Messages.
 
-![Final Output](/media/messaging-api/using-flex-message-simulator/en-final-output.png){className="[\"border\",\"w-fix-280\"]"}
+![Finished digital business card](/media/messaging-api/using-flex-message-simulator/en-final-output.webp){className="[\"border\",\"w-fix-280\"]"}
 
 ## Before you start
 
@@ -34,48 +34,44 @@ First, open [Flex Message Simulator](/flex-simulator/). If you aren't logged in 
 
 The UI of Flex Message Simulator has three areas:
 
-- **Preview area**: Displays the Flex Message generated with the data specified in the tree view area and property area.
-- **Tree view area**: Displays and lets you edit the data structure of the Flex Message.
-- **Property area**: Lets you set the properties of the item selected in the tree view area. The simulator uses the data entered here to generate a Flex Message.
+- **Tree view area (left)**: Displays and lets you edit the data structure of the Flex Message.
+- **Preview area (center)**: Displays the Flex Message generated with the data specified in the tree view area and property area.
+- **Property area (right)**: Lets you set the properties of the item selected in the tree view area. The simulator uses the data entered here to generate a Flex Message.
 
-![Flex Message Areas](/media/messaging-api/using-flex-message-simulator/en-areas.webp)
+![Flex Message Simulator layout](/media/messaging-api/using-flex-messages/flex-message-simulator.webp){className="[\"border\"]"}
 
-If you hover your mouse over an item in the tree view area, the corresponding area is highlighted in the preview area. See this in action from the video.
+If you hover over an item in the tree view area, the corresponding area is highlighted in the preview area.
 
-::video{width="883" height="381" controls="true"}
-
-  :source{src="https://vos.line-scdn.net/line-developers/docs/media/video/flex-message-simulator.mp4" type="video/mp4"}
-  Your browser does not support the video tag.
-::
+![Highlighted preview of an item in the tree view](/media/messaging-api/using-flex-message-simulator/highlight-preview.webp){className="[\"border\"]"}
 
 #### You can use Flex Message layout presets
 
 Flex Message Simulator offers predefined Flex Message layouts.
 
-To use a predefined layout, click **Showcase** at the top of the simulator. Once you make a choice, click **Create**.
+To use a predefined layout, click **Showcase** at the top right of the simulator. Choose a layout and click **Select**.
+
+![Flex Message Simulator Showcase](/media/messaging-api/using-flex-message-simulator/showcase.webp){className="[\"border\",\"w-fix-560\"]"}
 
 ::admonition{type="note" title="About layout"}
 In this tutorial, we don't use a predefined layout. We'll create a Flex Message from scratch.
 ::
 
-![Flex Message Simulator Showcase](/media/messaging-api/using-flex-message-simulator/showcase.webp)
-
 #### You can copy the Flex Message in JSON
 
-To copy a Flex Message generated in JSON, click **</>View as JSON** and then the **Copy** button.
+To copy a Flex Message as JSON, click **View as JSON** at the top right of the simulator. Select all the JSON displayed in the dialog and copy it.
 
-![View as JSON](/media/messaging-api/using-flex-message-simulator/view-as-json.png){className="[\"w-fix-360\"]"}
+![View as JSON button in the menu bar](/media/messaging-api/using-flex-message-simulator/view-as-json.webp){className="[\"border\",\"w-fix-640\"]"}
 
-## Tutorial shortcut
+### Skip the tutorial and go straight to the outcome
 
 To skip reading through the instructions and jump right to preview the outcome, :file-link[download]{file="/media/code-samples/flex-message-simulator-example.json"} the Flex Message object in JSON. To preview the outcome in Flex Message Simulator:
 
-1. Click **</>View as JSON**. A modal with JSON data is displayed.
-2. Remove the content in the modal.
-3. Copy and paste the content of the downloaded JSON file into the modal.
-4. Click **Apply** to save the change. The preview area shows the Flex Message we pasted in.
+1. Click **View as JSON**. A dialog with JSON data is displayed.
+2. Delete the content in the dialog.
+3. Copy and paste the content of the downloaded JSON file into the dialog.
+4. Click **Apply**. The Flex Message you pasted appears in the preview area.
 
-![Preview Flex Message created from sample JSON data](/media/messaging-api/using-flex-message-simulator/en-confirm-example-code-output.webp)
+![Sample JSON pasted into the dialog](/media/messaging-api/using-flex-message-simulator/en-confirm-example-code-output.webp){className="[\"border\"]"}
 
 ## 1. Select container type
 
@@ -83,13 +79,7 @@ Now that we learnt about Flex Message Simulator, let's get started to create a d
 
 To create a bubble container, click **New** and select **bubble** from the drop-down menu.
 
-![Select Bubble Type Container](/media/messaging-api/using-flex-message-simulator/select-bubble-type.webp)
-
-::admonition{type="tip" title="Tip"}
-When you select **bubble** from the drop-down menu, an "OK" message pops up at the bottom of the preview area. This means that your update is successfully reflected in the preview area.
-
-![Select Message Type](/media/messaging-api/using-flex-message-simulator/type.png){className="[\"w-min-120\"]"}
-::
+![Select Bubble Type Container](/media/messaging-api/using-flex-message-simulator/select-bubble-type.webp){className="[\"border\"]"}
 
 For more information about the types of containers, see [container](/docs/messaging-api/flex-message-elements/#container).
 
@@ -97,36 +87,40 @@ For more information about the types of containers, see [container](/docs/messag
 
 In the container we created, let's add a header to show the company name. A header is a type of a [block](/docs/messaging-api/flex-message-elements/#block) and so are hero, body, and footer. Header is mainly used to display the message subject or content heading.
 
-![Block style example](/media/messaging-api/using-flex-message-simulator/elements.png){className="[\"w-min-480\"]"}
+![The header, hero, body, and footer nodes and their corresponding blocks in the preview](/media/messaging-api/using-flex-message-simulator/elements.webp){className="[\"border\"]"}
 
-1. To add a header, select the **header** node in the tree view area. Click **+** at the top and click **box**.
-2. Set the background color of the header. In the property area, set the **backgroundColor** field with hexadecimal color code, `#00B900` in this tutorial, and hit the Enter key. Now the header is visually distinguishable from the body block.::admonition{type="tip" title="Hit the Enter key to apply your entry"}
-Whenever you add or select a property in the property area, hit the Enter key to apply your entry in the preview area. Then you can see the result in the preview area. From this point onward in this tutorial, we'll omit this instruction to not overwhelm you.
+1. To add a header, select **bubble** in the tree view area. Click **+** at the top left and select **Header**.  
+![Menu for adding a header](/media/messaging-api/using-flex-message-simulator/add-header.webp){className="[\"border\",\"w-fix-360\"]"}
+2. In the tree view area, select the **header** node you added. In the property area, enter `#00B900` in the **backgroundColor** field, then click outside the field.::admonition
+---
+type: tip
+title: Move focus away from the field to apply changes
+---
+Changes appear in the preview area when the field loses focus, such as when you click outside it. The following steps assume you move focus away after editing a field.
 ::
 
   
-![Set Header Background Color](/media/messaging-api/using-flex-message-simulator/set-header-color.png)
+![Set the header background color](/media/messaging-api/using-flex-message-simulator/set-header-color.webp){className="[\"border\"]"}
 3. Add a text in the header:
   1. From the tree view, click the **box [vertical]** node under **header**.::admonition{type="tip"}
   Vertical box is one of the box types for Flex Messages, that determines how the box's child components are placed within the box. For more information, see [Box component orientation](/docs/messaging-api/flex-message-layout/#box-component-orientation).
   ::
-  2. Click **+** in the tree view and then **text** from the drop-down menu. A **text** node is created under the **box [vertical]** node.
-  3. Click the text node from the tree view.
+  2. Click **+** in the tree view and then **Text** from the drop-down menu. A **text** node is created under the **box [vertical]** node.
+  3. In the tree view, click the **text** node you added.
   4. In the property area, replace "hello, world" in the **text** field with "Flex Message Corp".
 
 We made the header distinguishable with the new background color, but the header text is a bit difficult to read. Let's make the text stand out with a new color and style. In the tree view, click the text node and set the **color** property to `#FFFFFF` and **weight** to `bold`.
 
 Now you should see something like this. We have a distinguishable header with the text clearly visible.
 
-![Add Header Final Output](/media/messaging-api/using-flex-message-simulator/add-header-final.png)
+![Business card with a header](/media/messaging-api/using-flex-message-simulator/add-header-final.webp){className="[\"border\"]"}
 
 ## 3. Add an image
 
-One way to supplement our a digital business card visually is to add an image. With Flex Message Simulator, adding or styling an image can't get easier. To add an image, we'll use the [hero block](/docs/messaging-api/flex-message-elements/#block) which is mainly used to display image type content.
+One way to supplement a digital business card visually is to add an image. With Flex Message Simulator, adding or styling an image couldn't be easier. To add an image, we'll use the [hero block](/docs/messaging-api/flex-message-elements/#block) which is mainly used to display image type content.
 
-1. In the tree view, click the **hero** node.
-2. Click **+** and then **image** from the drop-down list. A default image is displayed in the preview.
-3. To change the image, click the **image** node from the tree view. In the property area, change the value of the **url** property to the location for your image. Your image must be in portrait mode. For the tutorial, you can use :file-link[this]{file="/media/messaging-api/using-flex-message-simulator/mary.png"} image.::admonition{type="note" title="Image requirements"}
+1. In the tree view area, select **bubble**. Click **+** at the top left and select **Hero: image**. The default image appears in the preview area.
+2. To change the image, click the **image** node in the tree view area. In the property area, enter the image URL in the **url** field. For the tutorial, use the URL of :file-link[this sample image]{file="/media/messaging-api/using-flex-message-simulator/mary.png"}.::admonition{type="note" title="Image requirements"}
 You can't upload image files to Flex Message Simulator. Specify a URL to an image that is uploaded on the web. The image and the image URL must satisfy these conditions:
 
 
@@ -140,58 +134,60 @@ You can't upload image files to Flex Message Simulator. Specify a URL to an imag
 To display a message without delay, we recommend that you keep the size of each image file to 1 MB or less.
 ::
 
-The image is changed successfully, but the image looks a little small compared to the background. Let's make the image bigger.
+The image appears in the preview, but it looks a little too large. Let's adjust its size.
 
-![Add Image](/media/messaging-api/using-flex-message-simulator/add-image.png)
+![Add an image](/media/messaging-api/using-flex-message-simulator/add-image.webp){className="[\"border\"]"}
 
 To change the image size, click the **image** node from the tree view and set the maximum image width in the **size** property. For this tutorial, click the button next to the property's input field and the `xl` keyword from the drop-down list. You *can* enter a value in pixels or %, instead. For more information, see the "size" property specification for [Image](/reference/messaging-api/#f-image).
 
-Now you have a business card with an enlarged image:
+Next, clear the values of **aspectRatio** and **aspectMode** in the property area.
 
-![Add Image Final Output](/media/messaging-api/using-flex-message-simulator/add-image-final.png)
+The image on the business card is now a little smaller.
+
+![Business card with the image size set](/media/messaging-api/using-flex-message-simulator/add-image-final.webp){className="[\"border\"]"}
 
 ## 4. Add a name
 
 A name in a business card is a must. Presenting key information such as a name in a noticeable style helps. To add a name under the image:
 
 1. In the tree view, click the **box [vertical]** node under **body**.
-2. Click **+** and then **text** from the drop-down menu. A text node is created under the box node.
+2. Click **+** and then **Text** from the drop-down menu. A text node is created under the box node.
 3. Click the **text** node from the tree view.
-4. In the property area, replace the "hello, world" in the **text** field with a name.
+4. In the property area, enter a name in the **text** field. For this tutorial, enter "Mary Smith".
 
 Like we did with the [header text](#add-header), let's style the name text. We want to increase the font size, make the font bold, and center align the text.
 
-- **Size**: Set the **size** property to `xl`. (Default size is "md".)
+- **Size**: Set the **size** property to `xl`.
 - **Bold**: Set the **weight** property to `bold`.
 - **Center align**: Set the **align** property to `center`.
 
 Now your business card has a name under the image:
 
-![Add Name Final Output](/media/messaging-api/using-flex-message-simulator/en-add-name-final.png)
+![Business card with a name](/media/messaging-api/using-flex-message-simulator/en-add-name-final.webp){className="[\"border\"]"}
 
 ## 5. Add a job title
 
 Another piece of information as important as a name in a business card is your job title. Let's add a job title under the name.
 
 1. In the tree view, click the **box [vertical]** node under **body**.
-2. Click **+** and then **text** from the drop-down menu. A new text node is created.
+2. Click **+** and then **Text** from the drop-down menu. A new text node is created.
 3. Click the new **text** node from the tree view.
-4. In the property area, replace "hello, world" in the **text** field with a job title.
+4. In the property area, enter a job title in the **text** field. For this tutorial, enter "Founder at Flex Message Corp".
 
 Since we aligned the name to the center, we want to align the job title also to the center. While the text node is selected, set the **align** property to `center`.
 
 Now your business card has a job title:
 
-![Add Job Title Final](/media/messaging-api/using-flex-message-simulator/en-add-job-title-final.png)
+![Business card with a job title](/media/messaging-api/using-flex-message-simulator/en-add-job-title-final.webp){className="[\"border\"]"}
 
 ## 6. Add a separator
 
 Later on, we'll add buttons to make the business card interactive. Before we do that, let's add a [separator](/reference/messaging-api/#separator) to visually separate the information section and interactive section.
 
 1. In the tree view, click the **box [vertical]** node under **body**.
-2. Click **+** and then **separator** from the drop-down menu. A separator is created right under the job title.
+2. Click **+** and then **Separator** from the drop-down menu. A separator is created right under the job title.
 
-![Add Separator](/media/messaging-api/using-flex-message-simulator/en-add-separator.png)
+![Add a separator](/media/messaging-api/using-flex-message-simulator/en-add-separator.webp){className="[\"border\"]"}
 
 The gap between the separator and the job title is almost none. Let's give a room between the two by giving a [margin](/reference/messaging-api/#separator) to the separator. For more information about margins, see [Separator](/reference/messaging-api/#separator) in the Messaging API reference.
 
@@ -200,14 +196,14 @@ The gap between the separator and the job title is almost none. Let's give a roo
 
 Now you have a separator in your business card with some room:
 
-![Add Separator Final](/media/messaging-api/using-flex-message-simulator/en-add-separator-final.png)
+![Business card with the separator margin set](/media/messaging-api/using-flex-message-simulator/en-add-separator-final.webp){className="[\"border\"]"}
 
 ## 7. Add buttons
 
 As mentioned in step 6, we want to add buttons to make our business card interactive. We want to add two buttons under the separator. First, we want a component to group the buttons.
 
 1. Click the **box [vertical]** under **body**.
-2. Click **+** and then **box** from the drop-down menu. A box node is created to add buttons to.
+2. Click **+** and then **Box** from the drop-down menu. A box node is created to add buttons to.
 
 We want the buttons to execute an action when pressed. Available action types for buttons are [URI action](/reference/messaging-api/#uri-action) and [postback action](/reference/messaging-api/#postback-action). For this tutorial, we'll add buttons to:
 
@@ -219,7 +215,7 @@ We want the buttons to execute an action when pressed. Available action types fo
 To set a button to open the company's website:
 
 1. In the tree view, click the **box [vertical]** created for the buttons.
-2. Click **+** and then **button** from the drop-down menu.
+2. Click **+** and then **Button** from the drop-down menu.
 3. Click the **button [action]** node.
 4. In the property area, scroll down to the **Action** section. By default, the **type** property is set to `uri`. Since we want to open a website URL, let's keep the value as is.
 5. From the **Action** section, set the **label** property to "Visit our website". This becomes the button label.
@@ -235,7 +231,7 @@ To set a button to open the company's website:
 
 Now we have a button in the business card to open the company website.
 
-![Add URI Action Button](/media/messaging-api/using-flex-message-simulator/en-add-uri-button.png)
+![Add a URI action button](/media/messaging-api/using-flex-message-simulator/en-add-uri-button.webp){className="[\"border\"]"}
 
 Like we did in the header text, name, and job title, we want to style the button. To make the tappable area more visible, we can add a color to the button. You can choose from three preset button styles to add the color with:
 
@@ -250,7 +246,7 @@ We recommend that you use the link style if you have multiple buttons stacked ve
 
 Your button should look something like this:
 
-![Change Button Color](/media/messaging-api/using-flex-message-simulator/en-change-button-color.png)
+![Set the button style to link](/media/messaging-api/using-flex-message-simulator/en-change-button-color.webp){className="[\"border\"]"}
 
 ### 7-2. Add a button to open a registration form made with LIFF
 
@@ -259,8 +255,8 @@ Let's continue to add the rest of the buttons. For the second button, we want to
 To create the second button:
 
 1. In the tree view, click the **box [vertical]** node that you created for the first button.
-2. Click **+** and then **button** from the drop-down menu. A button node is created.
-3. In the property area:
+2. Click **+** and then **Button** from the drop-down menu. A button node is created.
+3. In the tree view, select the **button [action]** node you added, then set the following properties in the property area.
 
   - Set the **style** property to `link`.
   - Set the **label** property to "Register with us".
@@ -269,18 +265,18 @@ To create the second button:
 
 Now we have the second button set with a LIFF URL:
 
-![Add LIFF Button](/media/messaging-api/using-flex-message-simulator/en-add-liff-button.png)
+![Add a LIFF button](/media/messaging-api/using-flex-message-simulator/en-add-liff-button.webp){className="[\"border\"]"}
 
-### 7-3. Distribute the buttons
+### 7-3. Add space above the buttons
 
-The buttons are stacked very tight to each other. It doesn't look like so, but if you change the button style to primary or secondary, you can tell right away. To distribute the buttons with some room in between, you can use [margin](/docs/messaging-api/flex-message-layout/#margin-property) or [padding](/docs/messaging-api/flex-message-layout/#padding-property) on the parent node, which is a box component for us. For this tutorial, we'll add padding:
+We have added both buttons, but the separator is too close to the first button. To leave more space between them, you can set [margin](/docs/messaging-api/flex-message-layout/#margin-property) or [padding](/docs/messaging-api/flex-message-layout/#padding-property) on the box component that contains both buttons. For this tutorial, we'll add padding to the top of the box.
 
 1. In the tree view, click the **box [vertical]** that contains the two buttons you created.
 2. In the property area, under the **Padding** section, set the **paddingTop** property to `10px`.
 
-Now we have the buttons with more space in between:
+A gap now appears between the separator and the first button.
 
-![Style Buttons](/media/messaging-api/using-flex-message-simulator/en-style-buttons.webp)
+![Set the top padding of the box containing the buttons](/media/messaging-api/using-flex-message-simulator/en-style-buttons.webp){className="[\"border\"]"}
 
 This is it. You completed this tutorial to create a digital business card!
 
