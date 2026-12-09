@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/messaging-api/using-flex-message-simulator
-__hash__: iS7Nsb506pwhH3u-eBmN50P7L4e7ipRppdEF5KLfrhA
+__hash__: yqm-xflSyhVjC9SQL-ZFlcBpmOESSOZk603KLjdJUwA
 seo:
   title: Tutorial - Create a digital business card with Flex Message Simulator
   description: null
@@ -20,7 +20,7 @@ In this tutorial, you'll learn how to use [Flex Message Simulator](/flex-simulat
 
 The outcome of this tutorial is a digital business card as shown below. You can get the outcome defined in JSON from this :file-link[download link]{file="/media/code-samples/flex-message-simulator-example.json"}. However, we recommend that you go through this tutorial to become familiar with Flex Message Simulator. We guarantee, this tool will become very handy for dealing with various use cases for Flex Messages.
 
-![Finished digital business card](/media/messaging-api/using-flex-message-simulator/en-final-output.webp){className="[\"border\",\"w-fix-280\"]"}
+![Finished digital business card](/media/messaging-api/using-flex-message-simulator/final-output-en.webp){className="[\"border\",\"w-fix-280\"]"}
 
 ## Before you start
 
@@ -38,7 +38,7 @@ The UI of Flex Message Simulator has three areas:
 - **Preview area (center)**: Displays the Flex Message generated with the data specified in the tree view area and property area.
 - **Property area (right)**: Lets you set the properties of the item selected in the tree view area. The simulator uses the data entered here to generate a Flex Message.
 
-![Flex Message Simulator layout](/media/messaging-api/using-flex-messages/flex-message-simulator.webp){className="[\"border\"]"}
+![Flex Message Simulator layout](/media/messaging-api/using-flex-messages/flex-message-simulator-en.webp){className="[\"border\"]"}
 
 If you hover over an item in the tree view area, the corresponding area is highlighted in the preview area.
 
@@ -71,7 +71,7 @@ To skip reading through the instructions and jump right to preview the outcome, 
 3. Copy and paste the content of the downloaded JSON file into the dialog.
 4. Click **Apply**. The Flex Message you pasted appears in the preview area.
 
-![Sample JSON pasted into the dialog](/media/messaging-api/using-flex-message-simulator/en-confirm-example-code-output.webp){className="[\"border\"]"}
+![Sample JSON pasted into the dialog](/media/messaging-api/using-flex-message-simulator/confirm-example-code-output-en.webp){className="[\"border\"]"}
 
 ## 1. Select container type
 
@@ -163,7 +163,7 @@ Like we did with the [header text](#add-header), let's style the name text. We w
 
 Now your business card has a name under the image:
 
-![Business card with a name](/media/messaging-api/using-flex-message-simulator/en-add-name-final.webp){className="[\"border\"]"}
+![Business card with a name](/media/messaging-api/using-flex-message-simulator/add-name-final-en.webp){className="[\"border\"]"}
 
 ## 5. Add a job title
 
@@ -178,7 +178,7 @@ Since we aligned the name to the center, we want to align the job title also to 
 
 Now your business card has a job title:
 
-![Business card with a job title](/media/messaging-api/using-flex-message-simulator/en-add-job-title-final.webp){className="[\"border\"]"}
+![Business card with a job title](/media/messaging-api/using-flex-message-simulator/add-job-title-final-en.webp){className="[\"border\"]"}
 
 ## 6. Add a separator
 
@@ -187,7 +187,7 @@ Later on, we'll add buttons to make the business card interactive. Before we do 
 1. In the tree view, click the **box [vertical]** node under **body**.
 2. Click **+** and then **Separator** from the drop-down menu. A separator is created right under the job title.
 
-![Add a separator](/media/messaging-api/using-flex-message-simulator/en-add-separator.webp){className="[\"border\"]"}
+![Add a separator](/media/messaging-api/using-flex-message-simulator/add-separator-en.webp){className="[\"border\"]"}
 
 The gap between the separator and the job title is almost none. Let's give a room between the two by giving a [margin](/reference/messaging-api/#separator) to the separator. For more information about margins, see [Separator](/reference/messaging-api/#separator) in the Messaging API reference.
 
@@ -196,7 +196,7 @@ The gap between the separator and the job title is almost none. Let's give a roo
 
 Now you have a separator in your business card with some room:
 
-![Business card with the separator margin set](/media/messaging-api/using-flex-message-simulator/en-add-separator-final.webp){className="[\"border\"]"}
+![Business card with the separator margin set](/media/messaging-api/using-flex-message-simulator/add-separator-final-en.webp){className="[\"border\"]"}
 
 ## 7. Add buttons
 
@@ -231,7 +231,7 @@ To set a button to open the company's website:
 
 Now we have a button in the business card to open the company website.
 
-![Add a URI action button](/media/messaging-api/using-flex-message-simulator/en-add-uri-button.webp){className="[\"border\"]"}
+![Add a URI action button](/media/messaging-api/using-flex-message-simulator/add-uri-button-en.webp){className="[\"border\"]"}
 
 Like we did in the header text, name, and job title, we want to style the button. To make the tappable area more visible, we can add a color to the button. You can choose from three preset button styles to add the color with:
 
@@ -246,7 +246,7 @@ We recommend that you use the link style if you have multiple buttons stacked ve
 
 Your button should look something like this:
 
-![Set the button style to link](/media/messaging-api/using-flex-message-simulator/en-change-button-color.webp){className="[\"border\"]"}
+![Set the button style to link](/media/messaging-api/using-flex-message-simulator/change-button-color-en.webp){className="[\"border\"]"}
 
 ### 7-2. Add a button to open a registration form made with LIFF
 
@@ -265,7 +265,7 @@ To create the second button:
 
 Now we have the second button set with a LIFF URL:
 
-![Add a LIFF button](/media/messaging-api/using-flex-message-simulator/en-add-liff-button.webp){className="[\"border\"]"}
+![Add a LIFF button](/media/messaging-api/using-flex-message-simulator/add-liff-button-en.webp){className="[\"border\"]"}
 
 ### 7-3. Add space above the buttons
 
@@ -276,7 +276,7 @@ We have added both buttons, but the separator is too close to the first button. 
 
 A gap now appears between the separator and the first button.
 
-![Set the top padding of the box containing the buttons](/media/messaging-api/using-flex-message-simulator/en-style-buttons.webp){className="[\"border\"]"}
+![Set the top padding of the box containing the buttons](/media/messaging-api/using-flex-message-simulator/style-buttons-en.webp){className="[\"border\"]"}
 
 This is it. You completed this tutorial to create a digital business card!
 

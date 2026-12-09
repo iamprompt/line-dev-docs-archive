@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /ja/docs/messaging-api/using-flex-message-simulator
-__hash__: nJdETMXSSqft-gNXfYydt9SHySy5dCF7fN-zDUsL0Ds
+__hash__: l3Lcdhzo_RzC1JIgg_Oqj0tP1UwaZmvFP4v3qsZztbA
 seo:
   title: チュートリアル - Flex Message Simulatorでデジタル名刺を作成する
   description: null
@@ -20,7 +20,7 @@ seo:
 
 このチュートリアルを最後まで進めると、次の画像のようなデジタル名刺が完成します。また、この:file-link[ダウンロードリンク]{file="/media/code-samples/flex-message-simulator-example-ja.json"}から、JSONで定義された結果を取得できます。しかし、このチュートリアルを通してFlex Message Simulatorに慣れることをお勧めします。このツールは、Flex Messageのさまざまなユースケースに対処するのにとても便利だからです。
 
-![完成したデジタル名刺](/media/messaging-api/using-flex-message-simulator/ja-final-output.webp){className="[\"border\",\"w-fix-280\"]"}
+![完成したデジタル名刺](/media/messaging-api/using-flex-message-simulator/final-output-ja.webp){className="[\"border\",\"w-fix-280\"]"}
 
 ## はじめる前に
 
@@ -71,7 +71,7 @@ Flex MessageをJSON形式でコピーするには、ページの右上にある�
 3. ダウンロードしたJSONファイルの中身をコピーし、モーダルにペーストします。
 4. ［**Apply**］をクリックします。ペーストしたFlex Messageがプレビューエリアに表示されます。
 
-![サンプルのJSONデータを貼り付けたモーダル](/media/messaging-api/using-flex-message-simulator/ja-confirm-example-code-output.webp){className="[\"border\"]"}
+![サンプルのJSONデータを貼り付けたモーダル](/media/messaging-api/using-flex-message-simulator/confirm-example-code-output-ja.webp){className="[\"border\"]"}
 
 ## 1. コンテナタイプを選ぶ
 
@@ -159,7 +159,7 @@ Flex Message Simulatorに画像ファイルはアップロードできません�
 
 次のように、名刺に名前が入りました。
 
-![名前が追加されたメッセージ](/media/messaging-api/using-flex-message-simulator/ja-add-name-final.webp){className="[\"border\"]"}
+![名前が追加されたメッセージ](/media/messaging-api/using-flex-message-simulator/add-name-final-ja.webp){className="[\"border\"]"}
 
 ## 5. 役職を追加する
 
@@ -174,7 +174,7 @@ Flex Message Simulatorに画像ファイルはアップロードできません�
 
 これで、名刺に役職が追加されました。
 
-![役職が追加されたメッセージ](/media/messaging-api/using-flex-message-simulator/ja-add-job-title-final.webp){className="[\"border\"]"}
+![役職が追加されたメッセージ](/media/messaging-api/using-flex-message-simulator/add-job-title-final-ja.webp){className="[\"border\"]"}
 
 ## 6. セパレータを追加する
 
@@ -183,16 +183,16 @@ Flex Message Simulatorに画像ファイルはアップロードできません�
 1. ツリービューエリアで、［**body**］の下にある1つ目の［**box [vertical]**］をクリックします。
 2. ［**+**］をクリックし、ドロップダウンメニューから［**Separator**］を選択します。役職のすぐ下にセパレータが追加されます。
 
-![セパレータを追加する](/media/messaging-api/using-flex-message-simulator/ja-add-separator.webp){className="[\"border\"]"}
+![セパレータを追加する](/media/messaging-api/using-flex-message-simulator/add-separator-ja.webp){className="[\"border\"]"}
 
-セパレータとその上の役職の間隔が狭く見えます。セパレータにマージンを設定して、両者の間に空間を作りましょう。マージンついて詳しくは、『Messaging APIリファレンス』の「[セパレータ](/reference/messaging-api/#separator)」を参照してください。
+セパレータとその上の役職の間隔が狭く見えます。セパレータにマージンを設定して、両者の間に空間を作りましょう。マージンについて詳しくは、『Messaging APIリファレンス』の「[セパレータ](/reference/messaging-api/#separator)」を参照してください。
 
 1. ツリービューエリアで、［**separator**］をクリックします。
 2. プロパティエリアで、［**margin**］フィールドを`md`に設定します。
 
 これで、余裕を持ったセパレータが追加されました。
 
-![セパレータのマージンを設定した名刺](/media/messaging-api/using-flex-message-simulator/ja-add-separator-final.webp){className="[\"border\"]"}
+![セパレータのマージンを設定した名刺](/media/messaging-api/using-flex-message-simulator/add-separator-final-ja.webp){className="[\"border\"]"}
 
 ## 7. ボタンを追加する
 
@@ -231,7 +231,7 @@ type: note
 
 これで、タップすると会社のウェブサイトに移動するボタンが名刺に追加されました。
 
-![URIアクションボタンを追加する](/media/messaging-api/using-flex-message-simulator/ja-add-uri-button.webp){className="[\"border\"]"}
+![URIアクションボタンを追加する](/media/messaging-api/using-flex-message-simulator/add-uri-button-ja.webp){className="[\"border\"]"}
 
 ヘッダーテキストや名前、役職で実施したように、ボタンにもスタイルを追加しましょう。ボタンに色を追加することで、タップ可能な領域がわかりやすくなります。次の3種類の定義済みのボタンスタイルから選んで色をつけることができます。
 
@@ -246,7 +246,7 @@ type: note
 
 ボタンが次のように表示されます。
 
-![ボタンにlinkスタイルを設定する](/media/messaging-api/using-flex-message-simulator/ja-change-button-color.webp){className="[\"border\"]"}
+![ボタンにlinkスタイルを設定する](/media/messaging-api/using-flex-message-simulator/change-button-color-ja.webp){className="[\"border\"]"}
 
 ### 7-2. LINE Front-end Framework（LIFF）で作成された登録フォームを開く
 
@@ -265,7 +265,7 @@ type: note
 
 これで、LIFFアプリを設定した2つ目のボタンができました。
 
-![LIFFボタンを追加する](/media/messaging-api/using-flex-message-simulator/ja-add-liff-button.webp){className="[\"border\"]"}
+![LIFFボタンを追加する](/media/messaging-api/using-flex-message-simulator/add-liff-button-ja.webp){className="[\"border\"]"}
 
 ### 7-3. ボタンの上に余白を追加する
 
@@ -276,7 +276,7 @@ type: note
 
 セパレータと最初のボタンの間に余白が追加されました。
 
-![ボタンをまとめたボックスに上部のパディングを設定する](/media/messaging-api/using-flex-message-simulator/ja-style-buttons.webp){className="[\"border\"]"}
+![ボタンをまとめたボックスに上部のパディングを設定する](/media/messaging-api/using-flex-message-simulator/style-buttons-ja.webp){className="[\"border\"]"}
 
 以上で、デジタル名刺を作成するチュートリアルは完了です！
 
