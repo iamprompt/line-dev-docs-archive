@@ -4,7 +4,7 @@ navigation: true
 description: An overview of the workflow for LINE MINI App development
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/line-mini-app/quickstart
-__hash__: 7GWjjDQ8a9s70n9a2CTrYm5wytLLrzxVQKhu6_DWq-M
+__hash__: fSYrnnNXoeq-4YKRdHTQZKb2Z0NcrQCrz-9hXuwCxOk
 seo:
   title: Get started with LINE MINI App
   description: An overview of the workflow for LINE MINI App development
@@ -83,6 +83,6 @@ Here are the tasks you should be aware of if you are running and promoting the s
 
   - [Know-Hows for service providers](/docs/line-mini-app/service/service-operation/)
   - [Place ads in LINE MINI Apps](/docs/line-mini-app/service/line-mini-app-ads/)
-  - [Re-review after updating your verified MINI App](/docs/line-mini-app/service/update-service/)
+  - [List of items requiring re-review when updating your verified MINI App](/docs/line-mini-app/service/update-service/)
   - [Use LINE Official Account](/docs/line-mini-app/service/line-mini-app-oa/)
   - [Link a LINE MINI App channel to a Business Manager organization](/docs/line-mini-app/service/business-manager-link/)

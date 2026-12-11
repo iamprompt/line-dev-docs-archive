@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/line-mini-app/service/business-manager-link
-__hash__: 66_vPShTALCR5rKMZMsX4boDHCIGkVlk7HLp5r4aRmM
+__hash__: LVx66Pr_rwTzpz6txNc4aJCgbbM2H608oSuIV-8UXkM
 seo:
   title: Link a LINE MINI App channel to a Business Manager organization
   description: ''
@@ -152,7 +152,7 @@ Check the business information of the LINE MINI App channel and the business inf
 
 #### If the business information of the LINE MINI App channel is incorrect
 
-Update the business information of the LINE MINI App channel with the correct information. Updating the business information requires a re-review of the LINE MINI App. For more information, see [Re-review after updating your verified MINI App](/docs/line-mini-app/service/update-service/).
+Update the business information of the LINE MINI App channel with the correct information. Updating the business information requires a re-review of the LINE MINI App. For more information, see [List of items requiring re-review when updating your verified MINI App](/docs/line-mini-app/service/update-service/).
 
 After the re-review of the LINE MINI App is completed and the updates have been applied to the LINE MINI App channel for Published, request an [account linking review resubmission](#account-linking-review-resubmission).
 

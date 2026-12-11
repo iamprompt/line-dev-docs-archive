@@ -4,7 +4,7 @@ navigation: true
 description: LINEミニアプリの開発について作業の流れを説明します。
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"jp"}'
 path: /ja/docs/line-mini-app/quickstart
-__hash__: Qu3XxhuDVIrqHDtOQL2PqQIdhH43Ej51OLzVtdY5ULs
+__hash__: hX2lQ6othGyV3KqD30zpiAQmiTcVWdixr6FmSxfrlvc
 seo:
   title: はじめに
   description: LINEミニアプリの開発について作業の流れを説明します。
@@ -83,6 +83,6 @@ LINEミニアプリで提供サービスを運営する際の注意点を覚え�
 
   - [サービス事業主のためのノウハウ](/docs/line-mini-app/service/service-operation/)
   - [LINEミニアプリに広告を掲載する](/docs/line-mini-app/service/line-mini-app-ads/)
-  - [認証済ミニアプリ更新後の再審査](/docs/line-mini-app/service/update-service/)
+  - [認証済ミニアプリの更新時に再審査が必要な項目一覧](/docs/line-mini-app/service/update-service/)
   - [LINE公式アカウントを活用する](/docs/line-mini-app/service/line-mini-app-oa/)
   - [LINEミニアプリチャネルをビジネスマネージャーの組織と接続する](/docs/line-mini-app/service/business-manager-link/)
