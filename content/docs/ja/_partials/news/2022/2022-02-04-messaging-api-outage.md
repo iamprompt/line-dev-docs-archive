@@ -6,7 +6,7 @@ meta: >-
   {"date":"2022-02-04 00:00 UTC","tags":"outage-report,
   messaging-api","locale":"ja"}
 path: /ja/_partials/news/2022/2022-02-04-messaging-api-outage
-__hash__: BgqD9Ptydd-2JDF3vvBgDypkMYmEjTpFgFutxm0pRQY
+__hash__: YwCrLvitFYvFlz9A935cUxkRPFdZL2yPsUwVMA7Q6G4
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: Messaging APIにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -52,4 +52,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
   - [ナローキャストメッセージを送る](/reference/messaging-api/#send-narrowcast-message)
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

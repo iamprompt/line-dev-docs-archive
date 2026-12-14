@@ -8,7 +8,7 @@ meta: >-
   {"date":"2021-02-26 02:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-02-26-rich-message-outage
-__hash__: Fr0mt_IuIs0sxpwSFqTJry52UY6jZEefH_APF4sUrIY
+__hash__: fxOX2QsxCxPIymOWrYFWWLWoiz1_AMu4mq0hN543wu8
 seo:
   title: 【復旧済み】リッチメニューの処理障害のお知らせ
   description: >-
@@ -45,4 +45,4 @@ Messaging APIで提供するリッチメニューの一部のAPIにおいて以�
 
 現在、障害は復旧されており、リッチメニューは正しく処理されています。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

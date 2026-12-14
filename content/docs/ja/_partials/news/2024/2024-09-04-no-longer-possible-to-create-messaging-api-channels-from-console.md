@@ -9,7 +9,7 @@ meta: >-
   console","locale":"ja"}
 path: >-
   /ja/_partials/news/2024/2024-09-04-no-longer-possible-to-create-messaging-api-channels-from-console
-__hash__: cTdBaYT59Nsm242il9tNXd2ziMnACcRyC4o_7RTjLOM
+__hash__: UDkWZgvq3VWk9bwzbxwXhA8qXQYiX1k25mzsukNu9eo
 seo:
   title: 2024年9月4日をもってLINE DevelopersコンソールからMessaging APIチャネルを直接作成することはできなくなりました
   description: >-
@@ -34,4 +34,4 @@ seo:
 2. 作成したLINE公式アカウントでMessaging APIの利用を有効にする。  
 詳しくは、『Messaging APIドキュメント』の「[2. LINE公式アカウントでMessaging APIを有効にする](/docs/messaging-api/getting-started/#using-oa-manager)」を参照してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

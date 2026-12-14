@@ -5,7 +5,7 @@ description: 2023年9月上旬に、Messaging APIで応答メッセージおよ�
 meta: '{"date":"2023-07-31 00:00 UTC","tags":"Messaging API","locale":"ja"}'
 path: >-
   /ja/_partials/news/2023/2023-07-31-change-the-response-when-sending-a-message-using-the-messaging-api
-__hash__: xy72ApZsZ6PGpRHtC4RqkGdPW4iH_yHb-kFs0aZOzhg
+__hash__: OMO80a3xTXgOnJpBHLS2oebn6KkIVnIyh9ZgTM9ZJ6Y
 seo:
   title: 2023年9月上旬よりMessaging APIでメッセージを送信した際のレスポンスが変わります
   description: 2023年9月上旬に、Messaging APIで応答メッセージおよびプッシュメッセージを送信した際の、レスポンスの仕様を変更する予定です。
@@ -55,4 +55,4 @@ seo:
 
 なおこの仕様変更のように、今後もMessaging APIの機能に追加または変更があった際には、レスポンスのJSONオブジェクトの構造が変更される可能性があります。この変更には、プロパティの追加、プロパティの順序の変化、データの要素間の空白や改行の有無が含まれます。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

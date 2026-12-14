@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-07-01 02:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-07-01-messaging-api-outage
-__hash__: yQDGfWwytC3EClTyqqLPb-n4wMsSVedhPAQgqPrnWwg
+__hash__: UKEgHznzT5VxrS-ddkYfJZOLkFRXJT7TG8UwcNCnuLE
 seo:
   title: 【復旧済み／更新】Messaging API障害のお知らせ
   description: ''
@@ -51,4 +51,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 影響のあったボットの数は非常に限られており、対象となったボット（ボットA、ボットB）の管理者には、順次個別にご連絡を差し上げております。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2025-06-19 00:00 UTC","tags":"console, line-mini-app,
   options-for-corporate-customers, outage-report","locale":"ja"}
 path: /ja/_partials/news/2025/2025-06-19-notification-email-outage
-__hash__: hDQ47xc20HlBvojqLaCw40Uekx9t6lvDV_SjqYNVuTE
+__hash__: 8sY7IK-g0VwIWC5lgl5iVZZUrsC5vBmjcyxE_rpuDb4
 seo:
   title: 【復旧済み】LINE Developersコンソール メール送信障害のお知らせ
   description: LINE Developersコンソールの各種メール送信処理において、以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -41,4 +41,4 @@ LINE Developersコンソールの各種メール送信
   
 なお障害発生時は、LINE API Statusにて速報をお知らせしております。詳しくは、『LINEプラットフォームの基礎知識』の「[LINEプラットフォームの稼働状況を確認する（LINE API Status）](/docs/basics/line-api-status/)」を参照してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

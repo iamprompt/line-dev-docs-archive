@@ -5,7 +5,7 @@ description: セキュリティ強化の観点から、2024年9月3日にLINEビ
 meta: '{"date":"2024-08-30 00:00 UTC","tags":"console","locale":"ja"}'
 path: >-
   /ja/_partials/news/2024/2024-08-30-two-step-verification-is-enabled-for-console-logins
-__hash__: uahEmQzW5aX8vWucY5wvF8IPZrz_wg90Fq-CyxFZDvE
+__hash__: eU0QpzN458_f9uJZBsJhkvNthwGpVxcmUb2wcHz_1Rw
 seo:
   title: 2024年9月3日にLINE Developersコンソールへのログインで2段階認証が有効化されます
   description: セキュリティ強化の観点から、2024年9月3日にLINEビジネスIDにおいて2段階認証が有効化されます。
@@ -23,4 +23,4 @@ seo:
 
 ![LINEビジネスIDの設定画面では、有効化された2段階認証をオフにすることもできます](/media/news/2024/line-business-id-profile-ja.webp){className="[\"border\",\"w-fix-480\"]"}
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

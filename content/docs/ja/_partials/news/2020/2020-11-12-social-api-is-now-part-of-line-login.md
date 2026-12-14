@@ -4,7 +4,7 @@ navigation: true
 description: これまでSocial APIと呼ばれていた機能は、これからはLINEログインの一部の機能として扱われることになりました。
 meta: '{"date":"2020-11-12 00:00 UTC","tags":"LINE Login, Social API","locale":"ja"}'
 path: /ja/_partials/news/2020/2020-11-12-social-api-is-now-part-of-line-login
-__hash__: DoUBvA90KuRN2Fng8PZoJ1sOGNRUipAgsg-uxCIo0Jo
+__hash__: uT7SptFRzF0wn7oVj1U-26SWCJyrMT5ORgQdt4zl3ms
 seo:
   title: Social APIがLINEログインの一部になりました
   description: これまでSocial APIと呼ばれていた機能は、これからはLINEログインの一部の機能として扱われることになりました。
@@ -31,4 +31,4 @@ LINEログイン v2.0（旧Social API v2.0）のドキュメントおよびAPI�
 - [LINEログイン v2.0 APIリファレンス](/reference/line-login-v2/)
 ::
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-07-06 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-07-06-messaging-api-outage
-__hash__: JmV2vusyaBNdUfZ6L6GQLkOGOO0jIGatGs0B6rfPOgs
+__hash__: GfSJdK8qd6nGEkIQVGOidgQmZlbQweCO3CZY6kZ7Eno
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: Messaging APIにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -36,4 +36,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 なお本障害の影響で、APIリクエストは成功したが実際に送信されなかったメッセージについては、LINE公式アカウントのご利用料金、および[送信済みのプッシュメッセージの数を取得する](/reference/messaging-api/#get-number-of-push-messages)エンドポイント等で確認可能な「送信済みメッセージの数」にはカウントされません。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

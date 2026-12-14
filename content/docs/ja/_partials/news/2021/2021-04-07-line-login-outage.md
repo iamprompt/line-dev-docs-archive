@@ -8,7 +8,7 @@ meta: >-
   {"date":"2021-04-07 01:00 UTC","tags":"Outage report, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2021/2021-04-07-line-login-outage
-__hash__: oAWM04vvbqvPDwbqFtn0HXL8rZcEFWkP5Q_KexblHZo
+__hash__: Ru54LBNQu-vh9vj8L68Fc5vCzEmBtqq-ZaMcEPM4t1c
 seo:
   title: 【復旧済み】LINEログイン障害のお知らせ
   description: |-
@@ -37,4 +37,4 @@ LINEログインにおいて以下の障害が発生しておりましたが、�
 
 一部のリクエストにおいて、リクエスト内容が適切であるにも関わらず、HTTPステータスコード400のエラーが発生し、リクエストが正常に処理されない場合がありました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

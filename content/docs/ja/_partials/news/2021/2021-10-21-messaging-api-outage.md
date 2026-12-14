@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-10-21 01:00 UTC","tags":"outage-report, messaging-api,
   options-for-corporate-customers","locale":"ja"}
 path: /ja/_partials/news/2021/2021-10-21-messaging-api-outage
-__hash__: roBJVMbapM0koccn6h0AsuTF2yLlo_aBfZCmqgazxMc
+__hash__: 4w4rGZhZ1IsUePOUbvvxrSe9FLxbMoG0Oye8iWFK138
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: Messaging APIにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -43,4 +43,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 詳しくは、『Messaging APIドキュメント』の「[失敗したAPIリクエストを再試行する](/docs/messaging-api/retrying-api-request/)」および「[リトライキーが利用可能なAPI](/docs/messaging-api/retrying-api-request/#apis-with-available-retry-keys)」を参照してください。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

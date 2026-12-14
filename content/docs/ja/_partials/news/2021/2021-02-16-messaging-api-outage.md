@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-02-16 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-02-16-messaging-api-outage
-__hash__: gXx6fDDjJMHzAte4bKJtM6cbKL_-EZjtYYlwR96HSkY
+__hash__: kG037lL5or7FkuE51glYGfNuIPdVBJxoA0mAN3Krnmw
 seo:
   title: 【復旧済み】Webhookイベント送信障害のお知らせ
   description: >-
@@ -28,4 +28,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 上記の期間、ngrokを利用した一部のボットサーバー（Webhook URL）へWebhookイベントを送信できていませんでした。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

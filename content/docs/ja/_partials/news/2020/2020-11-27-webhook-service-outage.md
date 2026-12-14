@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-11-27 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2020/2020-11-27-webhook-service-outage
-__hash__: CPpUvwO8zjmLK65ydDDQvSTw_Qci0egub2ExchU1WgI
+__hash__: 8xhWDnTbxmpuRvyGybUFRxmdu4w95IndGCxn6iIuPBs
 seo:
   title: 【復旧済み】Webhookイベント送信障害のお知らせ
   description: |-
@@ -35,5 +35,5 @@ Webhookイベントの送信
 
 一部のアカウントにおいて上記時間帯に、一部のWebhookイベントが正常に送信できておりませんでした。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。
 何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -5,7 +5,7 @@ description: >-
   LINEバージョン15.20.0より、liff.openWindow()メソッドでユニバーサルリンクやアプリリンクが有効なURLを開く場合の挙動を変更します。
 meta: '{"date":"2025-11-04 00:00 UTC","tags":"liff, line-mini-app","locale":"ja"}'
 path: /ja/_partials/news/2025/2025-11-04-liff-openwindow
-__hash__: kCt5zfATIB56c2D9VavIRuds2oUHnWhHbbWpwEUuVSQ
+__hash__: eB7upnUTuacnQGRzsE10UrbnrEVSI6O_30E2Zy-gb1s
 seo:
   title: LINEバージョン15.20.0よりliff.openWindow()メソッドの挙動が変更されます
   description: >-
@@ -44,4 +44,4 @@ LINEバージョン15.20.0 （2025年12月初旬リリース予定）
 
 [変更点](#changes-20251104)で示したとおり、ユーザーのOSやLINEのバージョンによって`liff.openWindow()`メソッドの挙動が異なります。`liff.openWindow()`メソッドを使ってLIFFブラウザからLINE以外のアプリを開きたい場合は、LIFFアプリの[動作環境](/reference/liff/#getting-environment)に応じて処理を実装してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

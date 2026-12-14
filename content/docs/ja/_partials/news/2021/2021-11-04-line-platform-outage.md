@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-11-04 01:00 UTC","tags":"outage-report, messaging-api,
   options-for-corporate-customers, line-mini-app","locale":"ja"}
 path: /ja/_partials/news/2021/2021-11-04-line-platform-outage
-__hash__: 4LU-aEwInX7wt15aQYmFI9a1vdaVzykyr3uXBDpyh6k
+__hash__: _nw8KqiomMQcuBfmWMd-Z5Cv7ZOzvzuyv9Q_clc893g
 seo:
   title: 【復旧済み】LINEプラットフォーム障害のお知らせ
   description: LINEプラットフォームにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -63,4 +63,4 @@ LINEプラットフォームにおいて以下の障害が発生しておりま�
   - [サービスメッセージを送る](/reference/line-mini-app/#send-service-message)
 
   
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

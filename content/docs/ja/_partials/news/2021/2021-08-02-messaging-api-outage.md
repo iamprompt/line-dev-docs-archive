@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-08-02 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-08-02-messaging-api-outage
-__hash__: 9H2iHKM1ot5YYEgh2rPdyIfdVIbbTvRBuK2b8X6Jh8c
+__hash__: Pb6jJ5HGBodFQDDcPX7V_GMeLTMwjTXx0WLro_Mpu30
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -32,4 +32,4 @@ Webhookイベントの送信
 
 上記の時間帯において、一部のチャネルでWebhookイベントの送信が遅延していました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

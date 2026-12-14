@@ -8,7 +8,7 @@ meta: >-
   {"date":"2018-03-26 00:00 UTC","tags":"Outage report, LINE
   Platform","locale":"ja"}
 path: /ja/_partials/news/2018/2018-03-26-devcenter-outage
-__hash__: 5nJDLE9TEgPF3cjjCm7Lr3pRkLGJPPFxZnKAwOf3z8k
+__hash__: L5MOUVf41Nfz63h4fNWyZvy2SK1GYuosZiukdigrauk
 seo:
   title: 【復旧済み】LINE Developersサイト 障害のお知らせ
   description: >-
@@ -32,4 +32,4 @@ Messaging API（ボット）チャネルのアイコン画像をLINE Developers�
 
 現在は復旧していますので、［Channel基本設定］画面でアイコン画像を再設定すると、LINE@アカウントにアイコン画像を設定できます。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

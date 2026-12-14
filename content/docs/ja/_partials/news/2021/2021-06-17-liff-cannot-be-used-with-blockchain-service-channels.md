@@ -9,7 +9,7 @@ meta: >-
   Blockchain","locale":"ja"}
 path: >-
   /ja/_partials/news/2021/2021-06-17-liff-cannot-be-used-with-blockchain-service-channels
-__hash__: pKoYIbX6aHPO8yLNu46rm4pGHRWZzsYmpV79dQlzc3M
+__hash__: a7ytc39sZBggQoR1JyfizcyGB7OTf7pcSSvYzIpbWZM
 seo:
   title: ブロックチェーンサービスのチャネルにはLIFFアプリを追加できなくなります
   description: >-
@@ -49,4 +49,4 @@ LIFFアプリを別のチャネルへ追加し直すと、LIFFアプリIDが再�
 
 詳しくは、『LIFFドキュメント』の「[LIFFアプリをチャネルに追加する](/docs/liff/registering-liff-apps/)」を参照してください。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

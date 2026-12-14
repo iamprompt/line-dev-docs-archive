@@ -7,7 +7,7 @@ meta: >-
   {"date":"2023-11-29 00:00 UTC","tags":"line-mini-app,
   end-of-life","locale":"ja"}
 path: /ja/_partials/news/2023/2023-11-29-discontinued-mini-home-pin-feature
-__hash__: qUzibtxb8evwZeT46t9l8SQOfob6tTbmx_l9yWOf318
+__hash__: FShKNfuBWi93Cnzfk0MTNzn03_eUN6A-p1AwI6y1cnM
 seo:
   title: LINEミニアプリをLINEアプリのホームタブに固定する機能を廃止しました
   description: >-
@@ -22,4 +22,4 @@ LINEミニアプリのユーザーに対して、ホームタブにLINEミニア
 
 今後、既にホームタブに固定されているLINEミニアプリについても、ホームタブから削除される予定です。ホームタブに固定する機能の代替機能として、最近利用したLINEミニアプリにホームタブからアクセスできる機能を提供予定です。
 
-LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2019-07-18 3:00 UTC","tags":"Outage report, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2019/2019-07-18-line-login-outage
-__hash__: M92awesExZnIVhPRAFo9EpLTd89pGgY5r7cNi-mPJFo
+__hash__: 72mkyD1EhV9puYpR_6D6QhmcBsDOff2iZdoMlV0zFkU
 seo:
   title: 【復旧済み】LINEログイン障害のお知らせ
   description: LINEログインにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。お客様には多大なご迷惑をお掛けし、誠に申し訳ございませんでした。
@@ -29,4 +29,4 @@ LINEログインにおいて以下の障害が発生しておりましたが、�
 - ウェブアプリ
 - デスクトップアプリ
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

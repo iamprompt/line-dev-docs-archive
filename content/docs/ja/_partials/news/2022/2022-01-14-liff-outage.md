@@ -6,7 +6,7 @@ meta: >-
   {"date":"2022-01-14 00:00 UTC","tags":"outage-report, liff,
   line-mini-app","locale":"ja"}
 path: /ja/_partials/news/2022/2022-01-14-liff-outage
-__hash__: bjlKmxmLrTtzTe3d8nemyqkMQwxWzKpFza4bxPgKuxM
+__hash__: B8nbIwS-15zAmmuI89uh79K_cub0e018oAH-K-czgUQ
 seo:
   title: 【復旧済み】LIFF/LINEミニアプリ障害のお知らせ
   description: ''
@@ -48,4 +48,4 @@ iOS版およびiPadOS版LINE 12.0.0のバグ
 
 こちらの条件に当てはまる場合は、ユーザーが利用しているLINEのバージョンを`12.0.1`以降にアップデートすることで問題が解消いたします。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

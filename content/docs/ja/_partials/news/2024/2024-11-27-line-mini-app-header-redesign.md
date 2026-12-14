@@ -6,7 +6,7 @@ meta: >-
   {"date":"2024-11-27 00:00 UTC","tags":"line-mini-app,
   end-of-life","locale":"ja"}
 path: /ja/_partials/news/2024/2024-11-27-line-mini-app-header-redesign
-__hash__: nIdcB0juddg9xLdQFu9g0cZahY-vHQ56DTk62M9zzjs
+__hash__: 4bbVr6InUr--MIYXMRWBI1N5iI4H8kuAhuoBDa1FPeo
 seo:
   title: 【更新】LINEミニアプリのヘッダーのリニューアルに伴い、「ヘッダーの背景色」機能を廃止しました
   description: ''
@@ -44,4 +44,4 @@ LINEミニアプリのヘッダーが次のように変更されました。
 
 それに伴い、ヘッダーをリニューアルし、認証済ミニアプリ間で統一されたヘッダーを提供することで、LINEミニアプリが認証済みかどうかをエンドユーザーが判別できるようにしました。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2022-02-10 00:00 UTC","tags":"messaging-api, liff, line-mini-app,
   LINE Login, console, line-blockchain","locale":"ja"}
 path: /ja/_partials/news/2022/2022-02-10-country-or-region-setting-request
-__hash__: Bu1U68GHLK0JnjdPJFmyB8c0c7rXaUc-J2mu1hSFhwg
+__hash__: xJikpPQq0Z5tiXLysdLI69LIj-a4e17gxEOa3jdVhGI
 seo:
   title: 【更新】改正個人情報保護法の施行に伴い、LINE公式アカウントや連動アプリを管理する会社または事業者は、所在国・地域を設定してください
   description: ''
@@ -93,4 +93,4 @@ seo:
 2022年3月8日までに、作成済みのLINEミニアプリの［**会社・事業者の所在国・地域**］を設定してください。
 ::
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

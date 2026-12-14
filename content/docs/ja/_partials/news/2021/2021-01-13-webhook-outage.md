@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-01-13 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-01-13-webhook-outage
-__hash__: bOYx5RfJh5crrw4VXH8SnIIM-HYFvx40Xmkr8i9P18U
+__hash__: MRIrblNqfXhH5Zca4ry36QbjwPqf_5OfbATP9bo8kTQ
 seo:
   title: 【復旧済み】Webhookイベント送信障害のお知らせ
   description: >-
@@ -32,4 +32,4 @@ Webhookイベントの送信
 
 上記の時間帯において、一部のアカウントでWebhookイベントの送信が遅延したり、正常に送信されなかった可能性があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

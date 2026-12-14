@@ -4,7 +4,7 @@ navigation: true
 description: 2020年7月中旬以降に、LIFFのヘッダーの仕様変更を予定しています。
 meta: '{"date":"2020-07-06 00:00 UTC","tags":"LIFF","new":"false","locale":"ja"}'
 path: /ja/_partials/news/2020/2020-07-06-liff-header-design-improvement
-__hash__: GXpPBOwmD18USkNB0808YJhHG-rwrstti3b54K2zmXg
+__hash__: 8QoKPZvlp0IK_Q9WwAUWG2Dy0DEgCuJrEXDdkfBly10
 seo:
   title: LIFFのヘッダーに機能が追加されます
   description: 2020年7月中旬以降に、LIFFのヘッダーの仕様変更を予定しています。
@@ -43,4 +43,4 @@ LIFFアプリの左上に表示されていたアイコンが非表示になり�
 2020年7月中旬以降
 
 なおこの仕様変更の内容および日時は、予告なく変更される可能性があります。
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

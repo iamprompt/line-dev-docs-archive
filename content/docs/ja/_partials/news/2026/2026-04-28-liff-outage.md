@@ -7,7 +7,7 @@ meta: >-
   {"date":"2026-04-28 00:00 UTC","tags":"outage-report, liff,
   line-mini-app","locale":"ja"}
 path: /ja/_partials/news/2026/2026-04-28-liff-outage
-__hash__: R0s8izVXryf28cjoauCHHBUmyHfRrnBoH9g3m5y01Aw
+__hash__: DSDCfoCz9fgTfUokKMKqLyzu14oO8FYGgyEhmn00JME
 seo:
   title: 【復旧済み】LIFF/LINEミニアプリ障害のお知らせ
   description: >-
@@ -41,4 +41,4 @@ LIFF/LINEミニアプリにおいて以下の障害が発生しておりまし�
 2.の発生日時において、[`liff.init()`](/reference/liff/#initialize-liff-app)メソッドでのLIFFアプリの初期化に失敗し、LIFFアプリおよびLINEミニアプリを正常に利用できない場合がありました。
 
   
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

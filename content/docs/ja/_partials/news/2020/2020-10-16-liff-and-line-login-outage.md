@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-10-16 00:00 UTC","tags":"Outage report, LINE Login,
   LIFF","locale":"ja"}
 path: /ja/_partials/news/2020/2020-10-16-liff-and-line-login-outage
-__hash__: RYtLvTGTLbjoE9Q3fVmG6ltlmKDt-mr8V_iuQU-M658
+__hash__: RqX2DwL1klUFR7Nk8Q4HUAc07ChK5Inx2Dl6iF0IfHU
 seo:
   title: 【復旧済み】LINEログインおよびLIFF障害のお知らせ
   description: |-
@@ -37,5 +37,5 @@ LINEログインおよびLIFFにおいて以下の障害が発生しておりま
 
 リクエストの一部で、ステータスコード500番台のエラーレスポンスが発生していました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。
 何卒ご理解を賜りますよう、よろしくお願い申し上げます。

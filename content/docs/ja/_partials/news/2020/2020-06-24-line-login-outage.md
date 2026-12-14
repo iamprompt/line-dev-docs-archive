@@ -6,7 +6,7 @@ meta: >-
   {"date":"2020-06-24 0:00 UTC","tags":"Outage report, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2020/2020-06-24-line-login-outage
-__hash__: cTgrSySCnRMmBL-0bG0BV3xxwnlq5FLVYWDOS-EkCf0
+__hash__: 3dNf5hR6Y9zAcV-RA8jeW8M_FStdeXMkG6ac1_3n-Pc
 seo:
   title: 【復旧済み】LINEログイン障害のお知らせ
   description: LINEログインにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。お客様には多大なご迷惑をお掛けし、誠に申し訳ございませんでした。
@@ -28,4 +28,4 @@ LINEログインにおいて以下の障害が発生しておりましたが、�
 
 ​なお、自動ログインおよびシングルサインオン（SSO）によるLINEログインは、影響を受けませんでした。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

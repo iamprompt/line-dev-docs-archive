@@ -8,7 +8,7 @@ meta: >-
   {"date":"2021-09-24 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-09-24-messaging-api-outage
-__hash__: fOBKb5owGMMjtWSAoWkTqSgO4b2vgdviYTqtZJJZQ6s
+__hash__: Po0-pxwvgau7l29sV9GTMvrdAE0RO1N7RrElJ_1k3MQ
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -99,5 +99,5 @@ LINE公式アカウントから[イメージマップメッセージ](/docs/mess
 ]
 ```
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。
 何卒ご理解を賜りますよう、よろしくお願い申し上げます。

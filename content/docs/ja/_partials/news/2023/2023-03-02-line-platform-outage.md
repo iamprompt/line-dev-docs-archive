@@ -6,7 +6,7 @@ meta: >-
   {"date":"2023-03-02 00:00 UTC","tags":"outage-report, line-platform,
   line-login, liff, line-mini-app","locale":"ja"}
 path: /ja/_partials/news/2023/2023-03-02-line-platform-outage
-__hash__: a0nPhLs_uufjUGwc8X0mV8crhK5HzFObwldr_DDtjCs
+__hash__: maKVt6371wRpf4TR94PuCYg8n-YUSHCjyIYleNSWFzI
 seo:
   title: 【復旧済み】LINEプラットフォーム障害のお知らせ
   description: >-
@@ -46,4 +46,4 @@ LINEアプリを用いた、以下の方法によるログインを正常に行�
 
 LIFF/LINEミニアプリを正常に利用できない場合がありました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

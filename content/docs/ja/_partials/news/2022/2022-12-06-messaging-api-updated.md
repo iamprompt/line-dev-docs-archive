@@ -6,7 +6,7 @@ description: >-
   APIにおいて、リクエストボディに指定するJSONオブジェクトのプロパティが重複している場合に、リクエストがエラーとなる仕様変更を行いました。
 meta: '{"date":"2022-12-06 00:00 UTC","tags":"Messaging API","locale":"ja"}'
 path: /ja/_partials/news/2022/2022-12-06-messaging-api-updated
-__hash__: 7y8zvWhILBbVcftd3648XcOzC2howyrDXbChhX8RRzE
+__hash__: nZmh4CkWpcewxHUVpguLSLSNOxcdErrzDnFBAVuuYQY
 seo:
   title: Messaging APIのリクエストにおいて、JSONオブジェクトのプロパティが重複している場合はエラーとなります
   description: >-
@@ -71,4 +71,4 @@ seo:
 
 Java版のSDKを利用している場合は、`5.0.3`以降のバージョンへの更新をお願いいたします。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

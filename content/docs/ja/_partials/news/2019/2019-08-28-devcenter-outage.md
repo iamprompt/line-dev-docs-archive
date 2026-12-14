@@ -8,7 +8,7 @@ meta: >-
   {"date":"2019-08-28 09:00 UTC","tags":"Outage report, LINE
   Platform","locale":"ja"}
 path: /ja/_partials/news/2019/2019-08-28-devcenter-outage
-__hash__: 3tRHwkq4ej5x1ENcT51dmvTaiJkY0gptTy_sPesMlPk
+__hash__: dIcGwQMihsyjLUBtCNvsCfaMdlqMwHOAw-FCEelUNzc
 seo:
   title: 【復旧済み】LINE Developersサイト 障害のお知らせ
   description: >-
@@ -30,4 +30,4 @@ LINE Developersサイトにおいて以下の障害が発生しておりまし�
 
 上記の時間中、[LINE Developersサイト](/)および[LINE Developersコンソール](/console/)にアクセスできない場合がありました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

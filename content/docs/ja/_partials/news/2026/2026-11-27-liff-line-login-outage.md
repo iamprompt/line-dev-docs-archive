@@ -7,7 +7,7 @@ meta: >-
   {"date":"2026-11-27 00:00 UTC","tags":"outage-report, line-login, liff,
   line-mini-app","locale":"ja"}
 path: /ja/_partials/news/2026/2026-11-27-liff-line-login-outage
-__hash__: mq8Rlze5QbS_y9pLpTM4j-W_OR0BPBlyaOLW7ZJcGiY
+__hash__: WvkCmPOcQDtWz1QAFcctTXT3v2AWSECq_OpHxG-2YkM
 seo:
   title: 【復旧済み】LINEログインおよびLIFF/LINEミニアプリ障害のお知らせ
   description: >-
@@ -48,4 +48,4 @@ LINEログインを正常に行うことができない場合がありました�
   
 なお障害発生時は、LINE API Statusにて速報をお知らせしております。詳しくは、『LINEプラットフォームの基礎知識』の「[LINEプラットフォームの稼働状況を確認する（LINE API Status）](/docs/basics/line-api-status/)」を参照してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-04-15 01:00 UTC","tags":"Outage report, LINE MINI
   App","locale":"ja"}
 path: /ja/_partials/news/2021/2021-04-15-service-message-outage
-__hash__: bwjT5tHZyvS-6dHHm_oZqO4AUnhDVWrd448q5dAexCA
+__hash__: ex9OhEJoRkNIyhNzc-z9m5Ok3xqz59dPd8KaZu4R5SE
 seo:
   title: 【復旧済み】LINEミニアプリのサービスメッセージ送信障害のお知らせ
   description: LINEミニアプリにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。お客様には多大なご迷惑をお掛けし、誠に申し訳ございませんでした。
@@ -31,4 +31,4 @@ LINEミニアプリの「[サービスメッセージを送る](/reference/line-
 
 一部のLINEミニアプリにおいて、「サービスメッセージを送る」エンドポイントへのリクエスト送信時に、ステータスコード500番台のエラーがレスポンスされておりました。現在は復旧しており正常にサービスメッセージを送れます。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

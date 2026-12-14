@@ -8,7 +8,7 @@ meta: >-
   {"date":"2021-08-17 00:00 UTC","tags":"Maintenance, Messaging API, LINE Login,
   LIFF, LINE MINI app, Options for corporate customers","locale":"ja"}
 path: /ja/_partials/news/2021/2021-08-17-line-api-maintenance
-__hash__: 6M6p3O_8P37wjr7WwdUUalbevo0bfybQdo-qWlG4SYw
+__hash__: RNgKVhA1UuACDKaMWhBHtHGfsCghwHYMbF-6dG-G6Xk
 seo:
   title: LINE API 緊急メンテナンスのお知らせ
   description: >-
@@ -43,4 +43,4 @@ LINE APIにおいて以下の緊急メンテナンスを予定しています。
 
 上記の[メンテナンス予定日時](#date-and-time-of-maintenance-20210818)の内、1分〜2分程度の間、一部のLINE APIリクエストにおいて、HTTPステータスコード500番台のエラーレスポンスが発生し、正常に処理が行われない可能性があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

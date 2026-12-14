@@ -6,7 +6,7 @@ meta: >-
   {"date":"2020-05-01 00:01 UTC","tags":"Messaging
   API","new":"false","locale":"ja"}
 path: /ja/_partials/news/2020/2020-05-01-restore-impression-audiences-related-apis
-__hash__: yeTX3FsTLDqWuNXjiiWZgHUuETXg44S0HqkNoE4l89Y
+__hash__: LslTmbCTeLs_G5yfDsGMpHOuiBh7wN7Kv_ZSeAZ9jag
 seo:
   title: 「オーディエンス」と「分析」の一部APIの使用再開のお知らせ
   description: 2020年4月22日に停止をお知らせしていたAPIが、制限付きで使用できるようになりました。
@@ -34,4 +34,4 @@ seo:
 - [インプレッションリターゲティング用のオーディエンスを作成する](/reference/messaging-api/#create-imp-audience-group)
 - [ユーザーの操作に基づく統計情報を取得する](/reference/messaging-api/#get-message-event)
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-01-22 00:00 UTC","tags":"Outage report, Flex Message
   Simulator","locale":"ja"}
 path: /ja/_partials/news/2020/2020-01-22-flex-simulator-outage
-__hash__: x8g48odC-4Sx0LUneXMac9rP3YviZz4CGOwQMej-edY
+__hash__: tMVVCzl1rahFpVF90bXikj9XLcfIYARppdsxNRZ4oaA
 seo:
   title: 【復旧済み】Flex Message Simulator障害のお知らせ
   description: >-
@@ -34,4 +34,4 @@ Flex Message Simulator（[https://developers.line.biz/flex-simulator/](/flex-sim
 
 上記の時間中、[Flex Message Simulator](/flex-simulator/)にアクセスできない状況になっておりました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

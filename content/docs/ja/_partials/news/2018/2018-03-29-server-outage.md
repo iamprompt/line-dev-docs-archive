@@ -8,7 +8,7 @@ meta: >-
   {"date":"2018-03-29 00:00 UTC","tags":"Outage report, LINE
   Platform","locale":"ja"}
 path: /ja/_partials/news/2018/2018-03-29-server-outage
-__hash__: oxCaUwGcISChsLIEpfDbN6i8vyRkEIl3Z1n13XeES_g
+__hash__: Xs0kMUhvTgctDYQgka7DAe9s6lgukc4nPyCF0vu92uY
 seo:
   title: 【復旧済み】Messaging API（ボット） 障害のお知らせ
   description: >-
@@ -33,4 +33,4 @@ Messaging API（ボット）において以下の障害が発生しておりま�
 - ユーザーが送信した画像、動画、音声、およびファイルを取得するAPI：[https://api.line.me/v2/bot/message/{messageId}/content](https://api.line.me/v2/bot/message/%7BmessageId%7D/content){rel="[\"nofollow\"]"}
 - リッチメニューAPI：[https://api.line.me/v2/bot/richmenu/](https://api.line.me/v2/bot/richmenu/){rel="[\"nofollow\"]"}*
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

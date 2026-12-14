@@ -7,7 +7,7 @@ meta: >-
   line-login, liff, line-mini-app, messaging-api,
   options-for-corporate-customers, console","locale":"ja"}
 path: /ja/_partials/news/2026/2026-07-28-messaging-api-outage
-__hash__: WKbAiVbZtGp77oyt-Wnh-NWdOrcJQFfMT57n9PEo_jc
+__hash__: 8QsMNFgLddokIEaxQjuyzJ6Yl5X-o9vmlFSw2mAQW1Y
 seo:
   title: 【復旧済み／更新】LINEプラットフォーム障害のお知らせ
   description: ''
@@ -86,4 +86,4 @@ LINEプラットフォームにおいて以下の障害が発生しておりま�
   
 なお障害発生時は、LINE API Statusにて速報をお知らせしております。詳しくは、『LINEプラットフォームの基礎知識』の「[LINEプラットフォームの稼働状況を確認する（LINE API Status）](/docs/basics/line-api-status/)」を参照してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

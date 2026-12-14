@@ -6,7 +6,7 @@ meta: >-
   {"date":"2019-12-23 00:00 UTC","tags":"Options for corporate customers, LINE
   Ads","locale":"ja"}
 path: /ja/_partials/news/2019/2019-12-23-options-for-corporate-customers
-__hash__: PEYd_kmAr6B3XewYGX78DBf98uAwVhqzN4kuSf0pzvA
+__hash__: OCKLZjckZ3jDZW5sG6Az-XGAJcDku3sUNsqE7otyxPk
 seo:
   title: 法人ユーザー向けオプションおよびLINE  Ads Platform APIのドキュメントがリリースされました
   description: ''
@@ -15,7 +15,7 @@ seo:
 ::admonition{title="2020年7月3日追記" type="note"}
 問い合わせ先を変更します。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
 ::
 
 法人ユーザー向けオプションおよびLINE Ads Platform APIのドキュメントがリリースされました。

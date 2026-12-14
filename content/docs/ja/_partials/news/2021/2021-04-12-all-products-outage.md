@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-04-12 00:00 UTC","tags":"Outage report, LINE
   Platform","locale":"ja"}
 path: /ja/_partials/news/2021/2021-04-12-all-products-outage
-__hash__: lK6Vk0KVwb4Y2dPZxOVjWBPV4jULysUKzap_laosev4
+__hash__: 1Xqoe3DvCGXOel823rieDjhc5SBTIHDmy-8qBbMTPg8
 seo:
   title: 【復旧済み／更新】LINEプラットフォーム障害のお知らせ
   description: ''
@@ -66,4 +66,4 @@ LINEプラットフォームおいて以下の障害が発生しておりまし�
 - Messaging APIチャネルの作成ができない場合がありました。
 
   
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

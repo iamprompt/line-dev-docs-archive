@@ -4,7 +4,7 @@ navigation: true
 description: LINE Developersコンソールの通知センターにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
 meta: '{"date":"2021-05-13 01:00 UTC","tags":"Console, Outage report","locale":"ja"}'
 path: /ja/_partials/news/2021/2021-05-13-notification-center-outage
-__hash__: 8atlz09K0T3xnclcCgni2N0FG9oISKgZ3tQ_FhwuypY
+__hash__: K1o2H_JPTt_JAYztzFWft-sG25ZLsPCzbwV4nUSutgs
 seo:
   title: 【復旧済み】LINE Developersコンソール通知センター障害のお知らせ
   description: LINE Developersコンソールの通知センターにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -34,4 +34,4 @@ LINE Developersコンソール通知センター
 
 現在障害はすべて復旧しており、正常に通知メールが送信されています。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

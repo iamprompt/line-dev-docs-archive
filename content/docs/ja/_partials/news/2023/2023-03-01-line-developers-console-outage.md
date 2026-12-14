@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{"date":"2023-03-01 00:00 UTC","tags":"console, outage-report","locale":"ja"}'
 path: /ja/_partials/news/2023/2023-03-01-line-developers-console-outage
-__hash__: k1DawCRsw9aaCGE2JfwO8ihqZ2eE64D9ZfO-IFJLIDs
+__hash__: pzPDGwts8YIJmlLIVRgBZYlAvuVU06nKKP0LIgKFeo0
 seo:
   title: 【復旧済み／更新】LINE Developersコンソール障害のお知らせ
   description: ''
@@ -40,4 +40,4 @@ LINE Developersコンソール
   - プロバイダーの権限は持っていなかったが、プロバイダーの配下にあるチャネルのAdmin権限、Member権限、もしくはTester権限を持っていた
   - 2021年10月19日から2023年2月28日の期間に、権限を持っていたチャネルが削除され、該当するプロバイダーの配下に権限を持つチャネルが存在しなくなった
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

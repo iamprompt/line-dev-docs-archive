@@ -6,7 +6,7 @@ meta: >-
   {"date":"2019-06-05 7:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2019/2019-06-05-messaging-api-outage
-__hash__: d88HBjgWFcQUo2rG0jMwuieZO-Cazj5N-raMGF76i9E
+__hash__: bxRE_0VlPsJDL3W3jAFwsizd4m9Y9fzDEDxlwqlvl-o
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -38,4 +38,4 @@ APIが呼び出される際に、ステータスコード403または500のエ�
 
 また、Webhookイベントが正常に送信できない場合がありました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

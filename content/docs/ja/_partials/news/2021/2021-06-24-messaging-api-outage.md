@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-06-24 01:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-06-24-messaging-api-outage
-__hash__: n0xrMdE1n8Pw_8S6xpTnhDoTszy8IdNk6vIf767vdQE
+__hash__: c119GIYeP0siExeKjTnwK_cLtGIm8Utyu2sLmQhtC0c
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -36,4 +36,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 発生日時の2の時間帯に、Webhookイベントの送信が遅延していた可能性があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

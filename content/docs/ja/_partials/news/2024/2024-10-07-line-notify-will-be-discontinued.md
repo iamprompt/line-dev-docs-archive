@@ -4,7 +4,7 @@ navigation: true
 description: 2025年3月31日をもって、LINE Notifyのサービスを終了します。
 meta: '{"date":"2024-10-07 00:00 UTC","tags":"end-of-life","locale":"ja"}'
 path: /ja/_partials/news/2024/2024-10-07-line-notify-will-be-discontinued
-__hash__: HbwMMVwcD6ptA2GyDlgJqLPxOqGisVAc_NXOZiD5P7s
+__hash__: V29S9jlQMNlbBS9dEzQlBp0iqlFolLpDmEQsgKRoiuM
 seo:
   title: 2025年3月31日をもって、LINE Notifyのサービスを終了します
   description: 2025年3月31日をもって、LINE Notifyのサービスを終了します。
@@ -47,4 +47,4 @@ Messaging APIで利用できる機能について詳しくは、『[Messaging AP
 
 [お問い合わせフォーム](https://contact-cc.line.me/category2Id/14043){rel="[\"nofollow\"]"}からご連絡ください。
 
-LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

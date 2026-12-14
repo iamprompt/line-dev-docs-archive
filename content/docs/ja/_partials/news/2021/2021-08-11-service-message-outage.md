@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-08-11 00:00 UTC","tags":"Outage report, LINE MINI App,
   line-login","locale":"ja"}
 path: /ja/_partials/news/2021/2021-08-11-service-message-outage
-__hash__: rAAa9o68pKcb7T-xDcDdQaZ7VTWR5Xw2gpComF77JUg
+__hash__: 4t_TKeYg1PxRr6Ox0dXUdAej2itL4gtYYBY2PW4TzRs
 seo:
   title: 【復旧済み／更新】LINEミニアプリおよびLINEログイン障害のお知らせ
   description: ''
@@ -44,4 +44,4 @@ LINEミニアプリにおいて以下の障害が発生しておりましたが�
 一部のLINE公式アカウントにおいて、[ボットリンク](/docs/line-login/link-a-bot/)機能を利用した友だち追加や、ブロックの解除の処理が正常に行われない場合がありました。
 
   
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

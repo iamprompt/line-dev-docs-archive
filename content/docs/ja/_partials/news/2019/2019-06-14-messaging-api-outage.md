@@ -6,7 +6,7 @@ meta: >-
   {"date":"2019-06-14 5:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2019/2019-06-14-messaging-api-outage
-__hash__: Bb9Y9rssj122uI6w1Iplko2c6ocGZ7ertsjOuY-lFQQ
+__hash__: TM3F-Jchja4AJ58ao_Vi40YqwwQc3hfLRpHHCUEBmwc
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -32,4 +32,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 APIが呼び出される際に、ステータスコード500番台のエラーが発生する場合がありました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-04-22 00:00 UTC","tags":"Outage report, Options for corporate
   customers","locale":"ja"}
 path: /ja/_partials/news/2021/2021-04-22-mark-as-read-outage
-__hash__: 2LZ4XRp_3VOXeyzPu_keXvvbClXZHfINvoWEdG0WhKs
+__hash__: i8lNUayGmT32ONKkExJA_9J7DtloIzpkJgVW_MfE8Lg
 seo:
   title: 【復旧済み】Mark-as-Read API障害のお知らせ
   description: ''
@@ -38,4 +38,4 @@ Mark-as-Read APIは、所定の申請等を行った法人ユーザーのみが�
 
 上記の時間帯において、Mark-as-Read APIのリクエストを正常に処理できず、ステータスコード400のエラーが発生していた可能性があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

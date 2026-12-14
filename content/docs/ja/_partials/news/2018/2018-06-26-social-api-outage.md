@@ -8,7 +8,7 @@ meta: >-
   {"date":"2018-06-26 00:00 UTC","tags":"Outage report, Social API, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2018/2018-06-26-social-api-outage
-__hash__: KqxnHnHFpPCKqG7xpnvc_Z9VmPGDEkCejTLatL9ZPB4
+__hash__: h6a0T7e9Rvar6fRSvb06qANpuIUJELeaP6BnEaSLCss
 seo:
   title: 【復旧済み】LINEログインとSocial APIの障害のお知らせ
   description: >-
@@ -34,4 +34,4 @@ LINEログインとSocial APIにおいて以下の障害が発生しておりま
 - ボットとの友だち関係の取得
 - LINEログイン
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

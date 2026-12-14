@@ -8,7 +8,7 @@ meta: >-
   {"date":"2021-03-10 00:00 UTC","tags":"Outage report, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2021/2021-03-10-line-login-outage
-__hash__: AjX10JDgnaSrXNcAa3b2i57P0YI5LHoGu2RZ5iFIE08
+__hash__: ZIGfZlyzR-Sorc74ocoXW8Uef499dyLYiqNAOdpS1a4
 seo:
   title: 【復旧済み】LINEログイン障害のお知らせ
   description: |-
@@ -37,4 +37,4 @@ LINEログインにおいて以下の障害が発生しておりましたが、�
 
 なお、[シングルサインオン（SSO）によるログイン](/docs/line-login/integrate-line-login/#line-sso-login)や、[メールアドレスログイン、QRコードログイン](/docs/line-login/integrate-line-login/#mail-or-qrcode-login)への影響はありませんでした。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

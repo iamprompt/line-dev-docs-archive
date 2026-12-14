@@ -6,7 +6,7 @@ meta: >-
   {"date":"2024-10-18 00:00 UTC","tags":"outage-report,
   messaging-api","locale":"ja"}
 path: /ja/_partials/news/2024/2024-10-18-messaging-api-outage
-__hash__: rBh1cc6wij1O5c0zc_KH_Zw5uKzW00QGjo3I0bBBT9g
+__hash__: Gz6MzCS5n0FDrnThOZc3kFmdwyUXmE3NB_COBdRT2Mw
 seo:
   title: 【復旧済み／更新】Messaging API障害のお知らせ
   description: ''
@@ -44,4 +44,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 なお、この不具合によって、LINE公式アカウントの利用料金が過剰に請求されることはありません。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

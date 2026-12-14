@@ -4,7 +4,7 @@ navigation: true
 description: LINE開発者契約を更新しました。この更新では、5.7の項目を追加しています。
 meta: '{"date":"2022-03-24 01:00 UTC","tags":"line-platform, console","locale":"ja"}'
 path: /ja/_partials/news/2022/2022-03-24-line-developers-agreement-updated
-__hash__: 2EzXuW4fuqLxnAnKjsxhLbk7PztLOQPR03mwMsrfKg8
+__hash__: huCQu1q5C8EiL3_pd-C-zMXciut_jnOaMbNuwS_aA38
 seo:
   title: LINE開発者契約を更新しました
   description: LINE開発者契約を更新しました。この更新では、5.7の項目を追加しています。
@@ -22,4 +22,4 @@ seo:
 
 [LINE開発者契約](https://terms2.line.me/LINE_Developers_Agreement?lang=ja){rel="[\"nofollow\"]"}は、LINEが提供するSDKまたはAPIの利用条件に関する契約です。[開発者](/docs/line-developers-console/overview/#developer)は、SDKまたはAPIを使用する前に本契約に合意する必要があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2019-02-25 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2019/2019-02-25-messaging-api-outage
-__hash__: vkFkz2w3w-fpFNkQA3J7BzmpG8WPSLCCuMNSI7_9zSo
+__hash__: _hmdMfaBtTrEMJOFHtXTpweb0E3rLknh7w8Ocq1Zw-k
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -29,4 +29,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 上記期間中、Messaging APIにステータスコード403または500のエラーが発生していました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

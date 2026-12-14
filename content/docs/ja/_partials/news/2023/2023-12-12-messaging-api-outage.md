@@ -6,7 +6,7 @@ meta: >-
   {"date":"2023-12-12 01:00 UTC","tags":"outage-report,
   messaging-api","locale":"ja"}
 path: /ja/_partials/news/2023/2023-12-12-messaging-api-outage
-__hash__: XOW4-IGwv6hugb3VUEgLflHRDBt9KRyTJCFhTnH05zc
+__hash__: 3WBZwCp7nB3crvPNRJWDYGz2R4wCqHLrxbysQDYiezs
 seo:
   title: 【復旧済み】「分析」の一部APIにおける障害のお知らせ
   description: Messaging APIにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -41,4 +41,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 上記の時間帯において、一部のリクエストを正常に処理できず、ステータスコード500番台のエラーが発生していました。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

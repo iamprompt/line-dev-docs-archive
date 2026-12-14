@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-08-04 00:00 UTC","tags":"Outage report, LINE Platform, Messaging
   API, LINE Login, LIFF, LINE MINI App, console","locale":"ja"}
 path: /ja/_partials/news/2021/2021-08-04-all-products-outage
-__hash__: 1Up4tpOJx1h0ZLyEcM-exR-wog24joYPI8MGTIOs5n8
+__hash__: V2tXMj2QIJ0XxJZsBt9iGE1dP1JM9CPkroctrJstQlE
 seo:
   title: 【復旧済み】LINEプラットフォーム障害のお知らせ
   description: LINEプラットフォームにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -59,6 +59,6 @@ LINEプラットフォームにおいて以下の障害が発生しておりま�
 - LINE Developersコンソールの一部機能が正常に利用できない場合がありました。
 
   
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。
 
 何卒ご理解を賜りますよう、よろしくお願い申し上げます。

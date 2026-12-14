@@ -6,7 +6,7 @@ description: >-
   v1のサーバーAPIの提供を終了します。提供終了日に、以下の機能を削除する予定です。
 meta: '{"date":"2020-01-21 00:00 UTC","tags":"LIFF","locale":"ja"}'
 path: /ja/_partials/news/2020/2020-01-21-liff-server-api-deprecation
-__hash__: NhYJaN4ELaUPGnjoAaRJMCJ0zpUib3ZjbBeOh9NImCE
+__hash__: HHeUeKuN3uyqePm4aFTz3y8vdGYTS7XJ6VlaQmD7LAQ
 seo:
   title: 2020年3月31日にLIFF v1のサーバーAPIの提供を終了します
   description: >-
@@ -34,4 +34,4 @@ seo:
 
 そのほかの機能も、同様の操作で利用できます。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ description: >-
   SDKの特定のバージョンにおいて、LIFFアプリのヘッダーに表示されるアクションボタン内のシェアボタンや、liff.permanentLink.createUrlBy()メソッドで生成されるURLの結果が変わりますのでお知らせします。
 meta: '{"date":"2024-10-15 00:00 UTC","tags":"liff, line-mini-app","locale":"ja"}'
 path: /ja/_partials/news/2024/2024-10-15-liff-server-update
-__hash__: clCPT0rhZPiTF_UIrDYvM0B_lFbA4tzWjwCOuA-wSc8
+__hash__: yOuqQB40eM_rrwlPGeY_13sBnVZSj-R8Xjbyo6HM1hw
 seo:
   title: 2024年11月11日以降に、LINEアプリとLIFF SDKの特定のバージョンにおいて、LIFFの一部機能で生成されるURLの結果が変わります
   description: >-
@@ -69,4 +69,4 @@ LIFFのサーバー側において、URLの処理を[RFC 3986](https://datatrack
 
 今回の変更に伴い、運用中のLIFFアプリに問題が発生した場合は、[お問い合わせフォーム](https://contact-cc.line.me/detailId/14043){rel="[\"nofollow\"]"}よりご連絡ください。フォーム内の「1)お困りの状況をお聞かせください」というフィールドでは、「不具合に関するお問い合わせ」を選択してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

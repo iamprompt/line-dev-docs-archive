@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-04-16 01:00 UTC","tags":"Outage report, LINE Login, LIFF, LINE
   MINI App","locale":"ja"}
 path: /ja/_partials/news/2021/2021-04-16-liff-line-login-outage
-__hash__: uSqNwLuOQT_zL9egrg484uc5Epocb0FHmc4RPDpdVUA
+__hash__: D_yzlmCdpGa5ArHmoPHjgJ-HOc4MO-xijkIpfBuh-bU
 seo:
   title: 【復旧済み／更新】LINEログインおよびLIFF/LINEミニアプリ障害のお知らせ
   description: ''
@@ -41,6 +41,6 @@ LINEログインおよびLIFF/LINEミニアプリの機能が、正常に利用�
 - LIFF/LINEミニアプリにアクセスできない
 - LIFFで提供するAPIが利用できない
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。
 
 何卒ご理解を賜りますよう、よろしくお願い申し上げます。

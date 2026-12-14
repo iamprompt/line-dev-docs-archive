@@ -6,7 +6,7 @@ meta: >-
   {"date":"2020-12-22 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2020/2020-12-22-messaging-api-outage
-__hash__: HFl9zoKhe6Eax1Tvm5qy10m_iMD_XiAdtt5Oef9-0j4
+__hash__: c1ZcFoVDyuFfJSpmVdHn0EvkB3MBW3oY4n5y6noKoW0
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: Messaging APIにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -34,4 +34,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 [ナローキャストメッセージの進行状況を取得する](/reference/messaging-api/#get-narrowcast-progress-status)エンドポイントを使ってナローキャストの進行状況を確認した際に、レスポンスの**phase**プロパティが`failed`、かつ**errorCode**プロパティが`1`の場合は、今回の障害の影響で失敗している可能性があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

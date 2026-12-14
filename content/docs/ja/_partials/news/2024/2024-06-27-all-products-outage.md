@@ -6,7 +6,7 @@ meta: >-
   {"date":"2024-06-27 01:00 UTC","tags":"outage-report, line-platform,
   line-login, liff, line-mini-app, messaging-api","locale":"ja"}
 path: /ja/_partials/news/2024/2024-06-27-all-products-outage
-__hash__: rYvLi7cAMOxdXDLasH434u50JDM_GCdmZBp9tugDEWU
+__hash__: 5Yj4IpGmtc6f2OpqmnOkJiw2kqLKXW7B3HAUn3yhphU
 seo:
   title: 【復旧済み】LINEプラットフォーム障害のお知らせ
   description: >-
@@ -56,4 +56,4 @@ LINEプラットフォームにおいて以下の障害が発生しておりま�
   
 なお障害発生時は、LINE API Statusにて速報をお知らせしております。詳しくは、2021年4月5日のニュース、「[サービスの稼働状況を確認できるLINE API Statusを公開しました](/news/2021/04/05/line-api-status/)」を参照してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

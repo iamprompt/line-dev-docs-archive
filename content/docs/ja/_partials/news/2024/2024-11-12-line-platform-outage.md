@@ -6,7 +6,7 @@ meta: >-
   {"date":"2024-11-12 02:00 UTC","tags":"outage-report, line-platform,
   line-login, liff, line-mini-app, messaging-api","locale":"ja"}
 path: /ja/_partials/news/2024/2024-11-12-line-platform-outage
-__hash__: MmGaEwIeNO06wIAsBB_NgkBvoyDZ-IHuEVDEpm6wgOo
+__hash__: viHDU7ZX1zeFTFZE6pXfyKOxfZJzA9QA-ZEL1MgmCcQ
 seo:
   title: 【復旧済み】LINEプラットフォーム障害のお知らせ
   description: >-
@@ -54,4 +54,4 @@ LINEプラットフォームにおいて以下の障害が発生しておりま�
 - 各エンドポイントへのリクエスト時に、一部のリクエストを正常に処理できず、ステータスコード500番台のエラーが返されるなどの事象が発生していました。
 
   
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

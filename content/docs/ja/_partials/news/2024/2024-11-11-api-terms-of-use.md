@@ -6,7 +6,7 @@ meta: >-
   {"date":"2024-11-11 00:00 UTC","tags":"line-official-account,
   messaging-api","locale":"ja"}
 path: /ja/_partials/news/2024/2024-11-11-api-terms-of-use
-__hash__: vP_pHcFwQQ_8kv6AU5hCIxgFycOt3N7P424Vkps03rI
+__hash__: 4KTgIxVU4PF66UDX1J2QgX5onaeIb9xrctKmpsPW78U
 seo:
   title: 【更新】2024年11月26日にLINE公式アカウントAPI利用規約を改定します
   description: ''
@@ -41,4 +41,4 @@ seo:
 
 なお日本（JP）の「[LINE公式アカウントAPI利用規約](https://terms2.line.me/official_account_api_terms_jp){rel="[\"nofollow\"]"}」では改定はございません。
 
-LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

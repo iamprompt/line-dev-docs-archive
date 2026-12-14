@@ -9,7 +9,7 @@ meta: >-
   Console","locale":"ja"}
 path: >-
   /ja/_partials/news/2021/2021-03-10-line-mini-app-background-setting-unavailable
-__hash__: g2yJIbmE1j2PXNr92wOHLeTO3u0yRdXUl4b5uE0KD38
+__hash__: PKsicIc3fYeBhhBwVC1XW40Wqtmt9k860k_DF2k1zoA
 seo:
   title: LINE DevelopersコンソールでLINEミニアプリの「ヘッダー背景色」の設定が一時的にできなくなります
   description: >-
@@ -33,4 +33,4 @@ seo:
 
 なお、［**ヘッダー背景色**］以外の項目は通常通り設定および変更可能です。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

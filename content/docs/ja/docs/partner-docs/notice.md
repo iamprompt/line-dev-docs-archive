@@ -5,7 +5,7 @@ description: 法人ユーザー向けのお知らせです。ニュースもあ�
 meta: >-
   {"layout":"feature-index","toc_max_depth":2,"content_class":"reduced-header-spacing"}
 path: /ja/docs/partner-docs/notice
-__hash__: 14tvjA3xtI-Ibp3QbLSvvjPuoB2Jq8pVS2TY20RUsvo
+__hash__: UA4htTKqpHOEarGtgzsqA7dYZD98uN7VvAFvGpAEy2g
 seo:
   title: 法人ユーザー向けのお知らせ
   description: 法人ユーザー向けのお知らせです。ニュースもあわせてご参照ください。
@@ -207,7 +207,7 @@ Messaging APIチャネルの設定で[Webhookの再送を有効](/docs/messaging
 
 [2023年7月18日](#partner-news-20230718)にお知らせしたとおり、2023年10月31日をもちまして、オーディエンスマッチAPIの提供を終了しました。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
 
 2023/08/31
 

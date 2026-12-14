@@ -8,7 +8,7 @@ meta: >-
   {"date":"2017-12-15 00:00 UTC","tags":"Outage report, LINE
   Platform","locale":"ja"}
 path: /ja/_partials/news/2017/2017-12-15-server-outage
-__hash__: _z_z3TuQlJN8yPyEfyRgwjotK2CHoR1dom_K-V9djxk
+__hash__: OMqMQPYJhUYr9EnmGXVWaLmc-kGczy2k_IO8lYpNhtU
 seo:
   title: 【復旧済み】Messaging API（ボット）とLINEログイン 障害のお知らせ
   description: >-
@@ -32,4 +32,4 @@ Messaging API（ボット）とLINEログインにおいて以下の障害が発
 2. Messaging APIにおけるWebhookに、正しいユーザーIDが設定されていなかった。
 3. ユーザーIDを指定したプッシュメッセージが失敗した。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

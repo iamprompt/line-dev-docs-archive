@@ -6,7 +6,7 @@ description: >-
   Developersコンソールにおいて、Memberユーザーがチャネルシークレットを取得できる不具合が見つかり、修正いたしました。お客様には多大なご迷惑をお掛けし、誠に申し訳ございませんでした。
 meta: '{"date":"2019-07-26 2:00 UTC","tags":"Outage report, Console","locale":"ja"}'
 path: /ja/_partials/news/2019/2019-07-26-channel-secret-leak
-__hash__: xO3UAl7zUij6N4rNg28BWFduTx0wBAeZnIQCsSynq-w
+__hash__: GZo9WxMuGiLlDxAgYJP_ED34_GWAZeTXLYIW0Oejtv0
 seo:
   title: 【修正済み】Memberユーザーがチャネルシークレットを取得できる不具合のお知らせ
   description: >-
@@ -54,4 +54,4 @@ LINEが強制的にチャネルシークレットを再発行することはあ�
 
 今回修正した不具合は、[LINE Security Bug Bounty Program](https://bugbounty.linecorp.com/ja/){rel="[\"nofollow\"]"}を通じて報告されました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2023-10-25 00:00 UTC","tags":"outage-report,
   line-mini-app","locale":"ja"}
 path: /ja/_partials/news/2023/2023-10-25-line-mini-app-outage
-__hash__: yeQVV-885Wd5b5QAqEHSWePrPjhxEXSVH2VDreY4cuU
+__hash__: ZRLtYOdr4agU7N7_kmMMW23SpyWQmOTS-iZgHn6qSOk
 seo:
   title: 【復旧済み】LINEミニアプリ障害のお知らせ
   description: LINEミニアプリにおいて以下の障害が発生しておりましたが、すべて復旧しております。お客様には多大なご迷惑をお掛けし、誠に申し訳ございません。
@@ -29,4 +29,4 @@ LINEミニアプリ
 - [サービス通知トークンを発行する](/reference/line-mini-app/#issue-notification-token)
 - [サービスメッセージを送る](/reference/line-mini-app/#send-service-message)
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

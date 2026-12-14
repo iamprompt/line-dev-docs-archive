@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-10-13 01:00 UTC","tags":"Console,
   options-for-corporate-customers, Outage report","locale":"ja"}
 path: /ja/_partials/news/2021/2021-10-13-notification-email-outage
-__hash__: fi1D1bCufPz7o-thLkmYOZqJuQ6E6yB7dJMDlKeb9FI
+__hash__: qVFHwMtAnEutjlj6kEOJxM7Sl4JEtmIWXAu48A_IBpI
 seo:
   title: 【復旧済み】LINE Developersコンソール メール送信障害のお知らせ
   description: LINE Developersコンソールの各種メール送信処理において、以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -42,4 +42,4 @@ LINE Developersコンソールおよび法人ユーザー向けオプション�
 
 なお、本障害の影響により正常に送信されなかったメールについては、障害復旧後の再送は行っておりません。お客様ご自身でプロバイダーおよびチャネルの権限付与や、メールアドレス認証のお手続きを再度行ってください。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

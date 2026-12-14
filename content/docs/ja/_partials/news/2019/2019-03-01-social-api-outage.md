@@ -8,7 +8,7 @@ meta: >-
   {"date":"2019-03-01 00:00 UTC","tags":"Outage report, Social API, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2019/2019-03-01-social-api-outage
-__hash__: laELiwKhvc-uix_AYMsvpaFA4UP8zXLCNnz9LDy6aEQ
+__hash__: HL5eKNSflBeUrcxkU0WJ2LOrZQSlAJnnCl80lNbbKtQ
 seo:
   title: 【復旧済み】LINEログインとSocial APIの障害のお知らせ
   description: >-
@@ -30,4 +30,4 @@ LINEログインとSocial APIにおいて以下の障害が発生しておりま
 
 LINEログインAPIおよびSocial APIに対するリクエストの一部で、ステータスコード500番台のエラーが発生していました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

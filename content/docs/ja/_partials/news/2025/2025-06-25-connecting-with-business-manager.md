@@ -7,7 +7,7 @@ meta: >-
   {"date":"2025-06-25 00:00 UTC","tags":"line-official-account, messaging-api,
   console","locale":"ja"}
 path: /ja/_partials/news/2025/2025-06-25-connecting-with-business-manager
-__hash__: 4oactvlPHPR0kfRCm-RhETavd9LdG3zE8ZSpcjHz9p0
+__hash__: glFyJb8nY92ST6rVuHiU4cEYyCbR6tBAkAeclQqfvMw
 seo:
   title: LINE公式アカウントの新規作成時にビジネスマネージャーとの接続が必須になりました
   description: >-
@@ -20,4 +20,4 @@ seo:
 
 詳しくは、「[Connect One 統合ビジネスプラットフォーム](https://www.lycbiz.com/sites/default/files/media/jp/news/20260226/ConnectOne_202602.pdf){rel="[\"nofollow\"]"}」（PDF）を参照してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

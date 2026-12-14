@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-08-17 00:00 UTC","tags":"Outage report, LINE
   Platform","locale":"ja"}
 path: /ja/_partials/news/2020/2020-08-17-messaging-api-outage
-__hash__: 9D3mIEuQqs9eQxSsxVkYRypmUEb1Rxs7l9j9CP3EC7A
+__hash__: oB06aC15HRk2Yo61EbRj94QSwyRZ9pOE7b2UNTyxTZg
 seo:
   title: 【復旧済み】LINE Developersサイト 障害のお知らせ
   description: >-
@@ -31,4 +31,4 @@ LINE Developersサイトにおいて以下の障害が発生しておりまし�
 上記の時間中、[LINE Developersコンソール](/console/)のMessaging APIチャネルの［**統計情報**］タブで統計グラフを確認できない状況になっていました。
 すでに復旧対応は完了し、統計グラフは正しく表示されています。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

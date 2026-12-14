@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-07-29 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2020/2020-07-29-messaging-api-outage
-__hash__: k93M69Gp5p5pqH2XNLd-EowaYaLypLYl4RO3nD6v1T0
+__hash__: 9m1KwCHr0sF2eKfNkqr5V0Go6Xhfz4ZBi6UkIBf7OyM
 seo:
   title: 【一部復旧済み】「分析」の一部APIの集計不具合のお知らせ
   description: >-
@@ -49,4 +49,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、一�
 いずれの現象も、メッセージ配信時のメッセージ通数の集計には影響がありません。
 ::
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

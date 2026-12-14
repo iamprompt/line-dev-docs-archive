@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-06-29 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-06-29-messaging-api-outage
-__hash__: q1CtuylKdGb4FICzv9RdEfqIboQsJiOt5GKe6WBQAO0
+__hash__: VAZ3fqBXaNHnEkAfyDuRYjYsZFPObm_djB6M0XTs-ME
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: Messaging APIにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。
@@ -45,4 +45,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 詳しくは、『Messaging APIドキュメント』の「[失敗したAPIリクエストを再試行する](/docs/messaging-api/retrying-api-request/)」および「[リトライキーが利用可能なAPI](/docs/messaging-api/retrying-api-request/#apis-with-available-retry-keys)」を参照してください。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

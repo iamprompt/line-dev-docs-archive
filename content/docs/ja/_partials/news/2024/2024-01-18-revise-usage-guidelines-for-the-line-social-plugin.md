@@ -5,7 +5,7 @@ description: 2024年2月1日にLINE Social Plugins利用ガイドラインの改
 meta: '{"date":"2024-01-18 00:00 UTC","tags":"social-plugins","locale":"ja"}'
 path: >-
   /ja/_partials/news/2024/2024-01-18-revise-usage-guidelines-for-the-line-social-plugin
-__hash__: ht5qxt_jHsAxllyoLzD5MtpSTb7tIsxo3Nz8-XNNfBA
+__hash__: ldSmSGug8loAiGm4FZo2fFsAoBKiR4oPswv_dc44Jvs
 seo:
   title: LINE Social Plugins利用ガイドラインの改定について
   description: 2024年2月1日にLINE Social Plugins利用ガイドラインの改定を予定しています。
@@ -17,4 +17,4 @@ seo:
 
 この改定をもちまして、従来のメールでのお問い合わせは受付終了となります。
 
-LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

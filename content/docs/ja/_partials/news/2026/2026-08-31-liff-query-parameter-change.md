@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{"date":"2026-08-31 00:00 UTC","tags":"liff, line-mini-app","locale":"ja"}'
 path: /ja/_partials/news/2026/2026-08-31-liff-query-parameter-change
-__hash__: q-rfikZHzwQGi8EiG-C71Kd2IJV7sf46zobfBqPvMXU
+__hash__: ZP9XudPX32Gj6uJt3niWRQS4ALa1gp4YZ8GqQ-0isJ4
 seo:
   title: 【更新】2026年10月7日より、LIFF URLのクエリパラメータの値に含まれる「?」の処理が変更されます
   description: ''
@@ -56,4 +56,4 @@ LIFFブラウザでLIFFアプリを開く際、URLを値として持つクエリ
 
 LIFFアプリが仕様変更前の処理に依存している場合、仕様変更後に正常に動作しなくなる可能性があります。変更前と変更後のどちらでも問題なく処理できるよう、LIFFアプリを実装することを推奨します。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

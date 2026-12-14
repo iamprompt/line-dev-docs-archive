@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-05-01 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2020/2020-05-01-messaging-api-outage
-__hash__: 0dqVi0PglZvX7HxxBQwA309qxaxSJGMNHY6uC5fEP54
+__hash__: wuJip-WL95DataacKeCr9B-d8XiHrXreuTCkxvxhYQ4
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: |-
@@ -35,4 +35,4 @@ Messaging APIで提供するすべての機能に影響が発生していた可�
 
 [Messaging API](/reference/messaging-api/)で提供するすべての機能に影響が発生していた可能性があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

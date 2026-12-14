@@ -6,7 +6,7 @@ meta: >-
   {"date":"2018-06-27 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2018/2018-06-27-messaging-api-outage
-__hash__: 2X7DI2YyJbyQ9ONxcOrnJEY9PPaPCJXbzlXtNryFL3Y
+__hash__: AGJXTvNm4NTuBaoOfZDSmNgu1vKJoHL3Oa5NF7nOjqE
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -28,4 +28,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 ユーザーとリッチメニューのリンクを解除するためにMessaging APIを呼び出したときに、そのユーザーがボットとのトーク画面を閉じていると、リッチメニューのリンクを解除できないという問題がありました。この問題は、ユーザーがiOS版LINE 8.7.0以降を使用し、リッチメニューがadmin-official.line.meで設定されていた場合にのみ発生しました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

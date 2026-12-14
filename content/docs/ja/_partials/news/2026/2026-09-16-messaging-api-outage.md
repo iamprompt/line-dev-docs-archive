@@ -6,7 +6,7 @@ meta: >-
   {"date":"2026-09-16 00:00 UTC","tags":"outage-report, messaging-api,
   options-for-corporate-customers","locale":"ja"}
 path: /ja/_partials/news/2026/2026-09-16-messaging-api-outage
-__hash__: rd_AGzMr_-oSKNo07Ud_JZiPELR5vNBLqgPZ9MvWPyw
+__hash__: 6y44tPOVImhFoC49tzd8lEpRalvsKEiNFJr3FLwSXLw
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: >-
@@ -40,4 +40,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 詳しくは、『Messaging APIドキュメント』の「[失敗したAPIリクエストを再試行する](/docs/messaging-api/retrying-api-request/)」および「[リトライキーを常に指定する](/docs/messaging-api/retrying-api-request/#apis-with-available-retry-keys)」を参照してください。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2024-02-29 00:00 UTC","tags":"line-official-account, messaging-api,
   options-for-corporate-customers, end-of-life","locale":"ja"}
 path: /ja/_partials/news/2024/2024-02-29-indonesia-features-change
-__hash__: ntUe79WjjX-3PwVTgp2JQKe6GALn2nuU3HvI0oEIMOI
+__hash__: 5S4bh8r3w-tAsv5JEE5wW08VnXsbXmE03hthGizlLEA
 seo:
   title: インドネシアにおけるMessaging APIの一部機能が2024年4月3日に廃止されます
   description: インドネシアにおけるLINE公式アカウントの戦略変更に伴い、Messaging APIの一部機能が廃止されますのでお知らせします。
@@ -45,4 +45,4 @@ seo:
 
 インドネシアにおいて、[LINEビーコン](/docs/messaging-api/using-beacons/)が使用できなくなります。仕様変更以降、ビーコン端末はインドネシアのユーザーを検出できなくなります。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

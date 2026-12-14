@@ -7,7 +7,7 @@ meta: >-
   {"date":"2021-09-02 00:00 UTC","tags":"Outage report, line-login,
   LIFF","locale":"ja"}
 path: /ja/_partials/news/2021/2021-09-02-line-login-outage
-__hash__: vtTWYsnPuOHAChSWAuXIlb7331N2Vr5sbTsUDPep-r8
+__hash__: dcnb0FcM_8UR4BTkEwqUjx11fzo0gYVW77fxfjiX3uI
 seo:
   title: 【復旧済み】LINEログインおよびLIFF障害のお知らせ
   description: >-
@@ -44,4 +44,4 @@ LINEログインおよびLIFFにおいて以下の障害が発生しておりま
 またLINE公式アカウントとの友だち関係を取得するリクエストを一部正常に処理できず、ステータスコード500番台のエラーが発生していました。
 
   
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

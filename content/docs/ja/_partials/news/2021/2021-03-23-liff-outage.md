@@ -4,7 +4,7 @@ navigation: true
 description: ''
 meta: '{"date":"2021-03-23 00:00 UTC","tags":"Outage report, LIFF","locale":"ja"}'
 path: /ja/_partials/news/2021/2021-03-23-liff-outage
-__hash__: wXvm11JAgyvJQqgkARY3O1fhAXmltXMdMyYHiWfBrLo
+__hash__: e2rHk3MbzPIZqquOV2RMw4HqTNFNEFQvkoEP5tOUH9c
 seo:
   title: 【復旧済み／更新】一部LIFF API障害のお知らせ
   description: ''
@@ -33,4 +33,4 @@ LIFFにおいて以下の障害が発生しておりましたが、すべて復�
 
 発生日時において、`liff.getFriendship()`の利用時にLIFFアプリを開いているブラウザで[オリジン間リソース共有（CORS）](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS){rel="[\"nofollow\"]"}ポリシー違反のエラーが発生し、正常に機能が利用できない場合がありました。すでに復旧しており、現在は正常に`liff.getFriendship()`をご利用いただけます。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

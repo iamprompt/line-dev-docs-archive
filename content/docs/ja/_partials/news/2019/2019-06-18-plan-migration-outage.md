@@ -8,7 +8,7 @@ meta: >-
   {"date":"2019-06-18 7:00 UTC","tags":"Outage report, Messaging API,
   Console","locale":"ja"}
 path: /ja/_partials/news/2019/2019-06-18-plan-migration-outage
-__hash__: cuNMrSLZilhluP3u0iAmCSNEFdsTWhEE1NDSJn8mg4k
+__hash__: PVVIRk-_c8rdwGN3m1ovYcqvnfxLf0HbbqzoTPWiijQ
 seo:
   title: 【復旧済み】LINE公式アカウントへの統合に伴う問題のお知らせ
   description: >-
@@ -32,4 +32,4 @@ seo:
 
 現在は、友だち数の制限は解除されています。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

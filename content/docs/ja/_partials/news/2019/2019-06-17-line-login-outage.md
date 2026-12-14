@@ -6,7 +6,7 @@ meta: >-
   {"date":"2019-06-17 5:00 UTC","tags":"Outage report, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2019/2019-06-17-line-login-outage
-__hash__: RwykR83CNUqHDN3KuBHPTzId4jg7quzo0M-t88jhwB0
+__hash__: w7kD12vvrN0FoRLpeDivwv6qPyS4BJ_2zkS6pY8KgSc
 seo:
   title: 【復旧済み】LINEログイン障害のお知らせ
   description: LINEログインにおいて以下の障害が発生しておりましたが、すべて復旧いたしました。お客様には多大なご迷惑をお掛けし、誠に申し訳ございませんでした。
@@ -26,4 +26,4 @@ LINEログインにおいて以下の障害が発生しておりましたが、�
 
 LINEログインに対するリクエストの一部で、ステータスコード400番台のエラーが発生していました。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

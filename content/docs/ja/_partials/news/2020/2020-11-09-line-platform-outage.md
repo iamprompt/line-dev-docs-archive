@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-11-09 00:00 UTC","tags":"Outage report, LINE
   Platform","locale":"ja"}
 path: /ja/_partials/news/2020/2020-11-09-line-platform-outage
-__hash__: aoSFMTHolWeHgxVzfszXsUAJ_fkmlfCc1dBIlzCUltI
+__hash__: Fo7vPRzGh342jtl73AE1sIX3J8qqdKaRjkmwxEZeCHY
 seo:
   title: 【復旧済み】LINEプラットフォーム障害のお知らせ
   description: |-
@@ -48,5 +48,5 @@ LINEプラットフォームおいて以下の障害が発生しておりまし�
 2020年11月9日 14:32頃 〜 22:07頃（UTC+9） | LINE DevelopersコンソールよりMessaging APIチャネル、およびブロックチェーンサービスチャネルの作成、設定変更が正常に行えない  
 * 発生日時には[緊急メンテナンス](/news/2020/11/09/urgent-maintenance-for-console/)の実施時間を含む
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。
 何卒ご理解を賜りますよう、よろしくお願い申し上げます。

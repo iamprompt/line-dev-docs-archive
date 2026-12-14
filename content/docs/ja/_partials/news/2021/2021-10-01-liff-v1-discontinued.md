@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-10-01 00:00 UTC","tags":"LIFF, LINE MINI app,
   end-of-life","locale":"ja"}
 path: /ja/_partials/news/2021/2021-10-01-liff-v1-discontinued
-__hash__: 6bS7NRgyb_xpjRpOv08n-64B0OEACQH2Ly1go32ALWY
+__hash__: 5wzU4c06tdo2zE3KjiZj4ViR4o_oqxneojXtLRMCDIY
 seo:
   title: 2021年10月1日をもってLIFF v1を廃止しました
   description: 2021年9月17日にお知らせしたとおり、LIFF v1を2021年10月1日に廃止いたしました。
@@ -32,4 +32,4 @@ LIFF v2への移行について詳しくは、2021年4月5日にお知らせし�
 
 今後、LIFF v1 SDKのURL（`https://d.line-scdn.net/liff/1.0/sdk.js`）の参照、および[LIFF v1 API](/reference/liff-v1/)の利用が順次できなくなります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

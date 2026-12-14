@@ -9,7 +9,7 @@ meta: >-
   deprecated","locale":"ja"}
 path: >-
   /ja/_partials/news/2022/2022-01-18-development-of-line-bot-designer-has-been-finished
-__hash__: 85CvBL2gq_jnmeSQrKNpIWJrwOCf8QtYfQ_7idQczn0
+__hash__: pGFM6p_xnwgezQBpQIliDQyoyqUWFEBl4xgW31pkYbU
 seo:
   title: LINE Bot Designerの開発を終了しました
   description: >-
@@ -25,4 +25,4 @@ LINEボットのプロトタイプの作成にご利用いただいている[LIN
 
 LINE Bot Designerは、将来的に:glossary-tooltip[[非推奨](/glossary/#deprecated)]{glossary-id="deprecated"}になる可能性がありますが、当面は「[LINE Bot Designerのダウンロード](/docs/messaging-api/download-bot-designer/)」よりダウンロードできます。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

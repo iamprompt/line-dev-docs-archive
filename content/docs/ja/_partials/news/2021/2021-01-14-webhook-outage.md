@@ -8,7 +8,7 @@ meta: >-
   {"date":"2021-01-14 00:00 UTC","tags":"Outage report, LIFF, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2021/2021-01-14-webhook-outage
-__hash__: QRm805TOTkj6Krrzg8HKvNAwbJPbyjy8-PrWTYgZo-g
+__hash__: UcNlgKX7DTH6cjxt2LLvFSNDsWXI7ARGgPgZyCkz-kA
 seo:
   title: 【復旧済み】Webhookイベント送信障害のお知らせ
   description: >-
@@ -36,4 +36,4 @@ LIFF SDKの[`liff.sendMessages()`](/reference/liff/#send-messages)メソッド�
 
 上記の時間帯において、Webhookイベントが送信されない障害が発生しました。現在、障害は復旧されており、Webhookイベントは正しく送信されます。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

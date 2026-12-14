@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-09-24 00:00 UTC","tags":"Outage report, LINE
   Login","locale":"ja"}
 path: /ja/_partials/news/2020/2020-09-24-line-login-outage
-__hash__: 5pmVgvf91fh-UNBn0jGrW5qdsjUxQ2fJ6x3-ncKyh10
+__hash__: BRc8CaEM-TvnzSjvMjykYXjoeyI_Og116O1eTFE93ns
 seo:
   title: 【復旧済み】LINEログイン障害のお知らせ
   description: |-
@@ -51,5 +51,5 @@ LINEはユニバーサルリンクに対応していますが、特定の端末�
 
 こちらの条件に当てはまる場合は、ユーザーが利用しているLINEのバージョンを`10.15.0`以降にアップデートすることで問題が解消いたします。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。
 何卒ご理解を賜りますよう、よろしくお願い申し上げます。

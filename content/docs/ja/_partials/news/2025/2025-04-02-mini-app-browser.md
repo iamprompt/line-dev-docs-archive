@@ -5,7 +5,7 @@ description: >-
   LINEミニアプリにおいて、現在は日本、タイ、台湾以外のLINE未使用ユーザーがウェブブラウザでサービスを利用できます。2025年10月より、すべてのユーザーがウェブブラウザでサービスを利用できるように仕様を変更する予定ですのでお知らせします。
 meta: '{"date":"2025-04-02 00:00 UTC","tags":"line-mini-app","locale":"ja"}'
 path: /ja/_partials/news/2025/2025-04-02-mini-app-browser
-__hash__: '-AbNevrUkF74fs8xysMKEh8BK0Cui8Q-7-pYwHNWQ2Y'
+__hash__: TMrw2GebrRU7sRsnDsygE60ia4dlU6KAdp-NeyLKMeA
 seo:
   title: LINEミニアプリにおいて、2025年10月よりすべてのユーザーがウェブブラウザでサービスを利用できるようになります
   description: >-
@@ -59,4 +59,4 @@ LINEミニアプリは、LINEアプリの:glossary-tooltip[[LIFFブラウザ](/g
 
 今回、このウェブブラウザ利用のポリシーに準拠するため、LINEミニアプリをウェブブラウザでも利用できるよう仕様を変更することとしました。
 
-LINEヤフー株式会社は今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEヤフー株式会社は、今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

@@ -6,7 +6,7 @@ meta: >-
   {"date":"2021-06-15 00:00 UTC","tags":"LINE Login, Messaging API, LINE
   Platform, end-of-life","locale":"ja"}
 path: /ja/_partials/news/2021/2021-06-15-dedisco-api-deprecation
-__hash__: hO4LTCbd2SRGYFdIsDqJKl_9kmSnUVYvyl1w4D-Y2IM
+__hash__: RPFupqQMKaZJfj0QAHgqhduyV93o1JwmIeEY0l0TSl8
 seo:
   title: 2021年6月末をもって、MIDをユーザーIDに変換するAPIの提供を終了します
   description: ''
@@ -33,4 +33,4 @@ seo:
 
 なお日時は、予告なく変更される可能性があります。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

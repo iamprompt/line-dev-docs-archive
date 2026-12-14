@@ -6,7 +6,7 @@ meta: >-
   {"date":"2020-07-15 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2020/2020-07-15-messaging-api-outage
-__hash__: BNM2FcsaycOSjjv1BSTXfi6lSqqx1I1GPh8Tf5OpE9I
+__hash__: v2q3o3gVHoOZGi1kF6hk2diQjOI292bRIr3J8na3_Wo
 seo:
   title: 【復旧済み】Webhookイベント送信障害のお知らせ
   description: >-
@@ -28,4 +28,4 @@ Messaging APIにおいて以下の障害が発生しておりましたが、す�
 
 上記の期間、ngrokを利用した一部のボットサーバー（Webhook URL）へWebhookイベントを送信できていませんでした。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

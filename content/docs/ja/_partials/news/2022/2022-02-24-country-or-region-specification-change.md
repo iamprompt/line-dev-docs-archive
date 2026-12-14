@@ -7,7 +7,7 @@ meta: >-
   {"date":"2022-02-24 00:00 UTC","tags":"messaging-api, LINE Login, console,
   line-blockchain","locale":"ja"}
 path: /ja/_partials/news/2022/2022-02-24-country-or-region-specification-change
-__hash__: VVvkMAaUtaK6yMzfY_Mtx7jpS5qr-dbKY4lw54iro1M
+__hash__: 9N636TyMkD4roPd6Eh0hW1sWfSmQU0bdxWirYfdFtr8
 seo:
   title: チャネルに設定する、会社または事業者の所在国・地域に「その他」を設定できなくなりました
   description: >-
@@ -38,4 +38,4 @@ seo:
 
 チャネルに設定された、所在国・地域の登録状況をより適切に管理するため、今回の仕様変更を実施しました。すでに「その他」を選択済みのお客様には、多大なご迷惑をお掛けし、誠に申し訳ございません。
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。

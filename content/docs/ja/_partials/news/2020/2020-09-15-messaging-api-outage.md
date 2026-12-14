@@ -8,7 +8,7 @@ meta: >-
   {"date":"2020-09-15 00:00 UTC","tags":"Outage report, Messaging
   API","locale":"ja"}
 path: /ja/_partials/news/2020/2020-09-15-messaging-api-outage
-__hash__: GjnGqKR-K_7Tc8hdLM6yb4JVv7o-8nsG7YNDYydJCDQ
+__hash__: A_PJMiz2X_Diz63qdT-pduDS7hKvOxMS-xRyD2Pk3tA
 seo:
   title: 【復旧済み】Messaging API障害のお知らせ
   description: |-
@@ -37,4 +37,4 @@ Messaging API呼び出し時に、リクエストの内容が正しくても、�
 
 Messaging API全般（[https://api.line.me/v2/bot/*）](https://api.line.me/v2/bot/*%EF%BC%89){rel="[\"nofollow\"]"}
 
-LINEは今後もお客様への一層のサービス向上に取組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
+LINEは今後もお客様への一層のサービス向上に取り組んでまいります。何卒ご理解を賜りますよう、よろしくお願い申し上げます。
