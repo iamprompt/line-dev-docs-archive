@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /ja/docs/messaging-api/beacon-device-spec
-__hash__: 6oZ-wkj0kt3MXA9rtV7peVJ-eRfij6aEjl210mfgqKU
+__hash__: h-2jTIkTvz9k0RrSQEeQYiRCPEVHv-EtNIc9WabUInk
 seo:
   title: LINE Beacon端末の仕様
   description: null
@@ -12,7 +12,7 @@ seo:
 
 # :page-title
 
-:markdown-controlsこのLINE Beaconの仕様は、LINE Beaconを利用するためにビーコン端末を導入したい法人ユーザー向けの仕様です。ビーコン端末は本仕様に準拠する必要があります。
+:markdown-controlsLINE Beaconで利用するビーコン端末は本ページの仕様に準拠する必要があります。
 
 [LINE Simple Beacon](https://github.com/line/line-simple-beacon){rel="[\"nofollow\"]"}と異なり、LINE Beaconのパケットには、セキュリティを保護する仕組みとして[Secure message](#generating-secure-message)が含まれます。
 
@@ -110,7 +110,7 @@ Secure messageを生成するには、以下のパラメータが必要です。
 - [Timestamp](#timestamp)
 - [Vendor key](#vendor-key)
 
-HWID、Lot key、およびVendor keyは、LINEヤフー株式会社が生成し管理するデータです。これらのパラメータを取得するには、LINEヤフー株式会社の貴社担当者までお問い合わせください。申請フォームを提出し、承認されると、パラメータが発行されます。
+HWID、Lot key、およびVendor keyは、LINEヤフー株式会社が生成し管理するデータです。
 
 #### Battery level
 

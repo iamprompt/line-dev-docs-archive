@@ -4,7 +4,7 @@ navigation: true
 description: LINE Beacon
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"en"}'
 path: /en/docs/partner-docs/line-beacon
-__hash__: YuE2NeN9u_-Q3s_Hdvt03j1SStvSaTHG4LlQqsGT6AE
+__hash__: X5hCPzSkao_Vj12COpEChUeusbelJgQAJvY4IPuDDVo
 seo:
   title: LINE Beacon
   description: LINE Beacon
@@ -12,12 +12,8 @@ seo:
 
 # :page-title
 
-:markdown-controls::admonition
----
-title: An application is required to use optional features
-type: note
----
-The features in this document are only available to corporate users who have submitted the required application. To use this service for your company's LINE Official Account, contact your sales representative or [our Sales partners](https://www.lycbiz.com/jp/partner/sales/){rel="[\"nofollow\"]"}.
+:markdown-controls::admonition{title="We are not accepting new applications" type="note"}
+Currently, we are not accepting new applications for LINE Beacon.
 ::
 
 ## About user settings

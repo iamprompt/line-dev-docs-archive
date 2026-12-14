@@ -4,7 +4,7 @@ navigation: true
 description: LINE Beacon
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /ja/docs/partner-docs/line-beacon
-__hash__: JuFWC-OdeTOsh_rCYMXMOnlD5iCX86rG9zKwLLhiXTA
+__hash__: klihU170IEIgt5Wl7EjVk7xynjW7sqZys3MHxWywO_c
 seo:
   title: LINE Beacon
   description: LINE Beacon
@@ -12,8 +12,8 @@ seo:
 
 # :page-title
 
-:markdown-controls::admonition{title="オプション機能を利用するには手続きが必要です" type="note"}
-本ドキュメントに記載の機能は、所定の申請等を行った法人ユーザーのみがご利用いただけます。自社のLINE公式アカウントでご利用になりたいお客様は、担当営業までご連絡いただくか、[弊社パートナー](https://www.lycbiz.com/jp/partner/sales/){rel="[\"nofollow\"]"}にお問い合わせください。
+:markdown-controls::admonition{title="新規利用受付を停止しています" type="note"}
+現在、LINE Beaconの新規利用受付を停止しています。
 ::
 
 ## ユーザーの設定について

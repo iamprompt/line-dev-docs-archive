@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /en/docs/messaging-api/beacon-device-spec
-__hash__: u3tAiJQygTx_OjTDQjNY4xL7IJ-imTxi55tVUSbdRf8
+__hash__: LLwnwCQ4UidDo4COFNAxGWctZQkbYO-ybNyRUqZUQiI
 seo:
   title: LINE Beacon device specification
   description: null
@@ -12,7 +12,7 @@ seo:
 
 # :page-title
 
-:markdown-controlsThis LINE Beacon specification is for corporate users who wish to deploy beacon devices to use LINE Beacon. Your beacon devices must comply with this specification.
+:markdown-controlsBeacon devices used with LINE Beacon must comply with the specification on this page.
 
 Unlike [LINE Simple Beacon](https://github.com/line/line-simple-beacon){rel="[\"nofollow\"]"} packets, LINE Beacon packets have the [secure message](#generating-secure-message) field as a mechanism for security.
 
@@ -110,7 +110,7 @@ To generate a secure message, you need these parameters:
 - [Timestamp](#timestamp)
 - [Vendor key](#vendor-key)
 
-LY Corporation generates and manages the HWID, lot key, and vendor key. To obtain these required parameters, contact the LY Corporation representative for your organization. Only after you (corporate users) submit an application form and get permission, the required parameters will be issued to you.
+LY Corporation generates and manages the HWID, lot key, and vendor key.
 
 #### Battery level
 
