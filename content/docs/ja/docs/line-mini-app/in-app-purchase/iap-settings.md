@@ -4,7 +4,7 @@ navigation: true
 description: null
 meta: '{"tags":null,"author":null,"last_updated":null,"source_language":"ja"}'
 path: /ja/docs/line-mini-app/in-app-purchase/iap-settings
-__hash__: ToeAwCKcaJjLHowh2rsLIle9n46y9bIXibAwz9_KMgQ
+__hash__: ioaaRMwvasggXYXc3v0ZOw1tRm3OYKnfNehIo0KWk8U
 seo:
   title: アプリ内課金の設定を行う
   description: null
@@ -54,24 +54,31 @@ LINEミニアプリのアプリ内課金では、決済ステータスの変更�
 
 テスト決済機能を利用するには、LINEミニアプリチャネルの専用のテスター権限が必要です。
 
-### テスト決済機能のテスター権限
+### テスター権限を付与する
 
-テスト決済機能のテスター権限は、当該LINEミニアプリチャネルのAdminまたはTester権限を持つアカウントのうち、最大20アカウントまで付与できます。
+テスト決済機能のテスター権限は、次の条件をすべて満たす開発者アカウントに付与できます。
 
-テスター権限の有効期間は30日間です。
+- 対象のLINEミニアプリチャネルのAdminまたはTester権限を持っている。
+- 開発者アカウントの[ビジネスIDにLINEアカウントが連携されている](/docs/line-developers-console/login-account/#link-business-account-with-line-account)。
 
-実際のテスト方法について詳しくは、[テスト決済のガイド](/docs/line-mini-app/in-app-purchase/implement-in-app-purchase/#test-payment-guide)を参照してください。
+::admonition{title="テスト決済には日本の電話番号が必要です" type="note"}
+テスト決済を行うには、開発者アカウントに連携しているLINEアカウントに、日本の電話番号を登録している必要があります。
+::
 
 #### テスターを登録する
+
+テスター権限は最大20アカウントまで付与できます。有効期間は30日間です。
 
 テスト決済機能のテスターの登録手順は次のとおりです。
 
 1. LINE Developersコンソールで、対象のLINEミニアプリチャネルを選択します。
 2. ［**アプリ内課金**］タブを選択し、［**アプリ内課金の設定**］を押します。
-3. 「テスト決済機能テスター権限」セクションの［**テスターを選択**］ドロップダウンリストから、登録したいアカウントを選択します。ドロップダウンリストには、当該LINEミニアプリチャネルの［**権限設定**］タブですでに追加されているアカウントが表示されます。
+3. 「テスト決済機能テスター権限」セクションの［**テスターを選択**］ドロップダウンリストから、登録したいアカウントを選択します。ドロップダウンリストには、対象のLINEミニアプリチャネルの［**権限設定**］タブですでに追加されているアカウントのうち、[テスター権限の付与条件](#tester-permissions)を満たすアカウントが表示されます。
 4. ［**有効にする**］ボタンを押します。
 
 登録が完了すると、リストにアカウント名、メールアドレス、有効期限が表示されます。
+
+テスト決済の条件と手順について詳しくは、「[テスト決済のガイド](/docs/line-mini-app/in-app-purchase/implement-in-app-purchase/#test-payment-guide)」を参照してください。
 
 #### テスター権限を管理する
 
